@@ -3,7 +3,8 @@
 ```java
 // Create the default (in-memory) workflow engine
 WorkflowEngine workflowEngine = new MemoryWorkflowEngineConfiguration()
-   .buildWorkflowEngine();
+  .initialize()
+  .getWorkflowEngine();
 
 // Create a workflow
 Workflow workflow = new Workflow()
@@ -12,12 +13,11 @@ Workflow workflow = new Workflow()
   .activity(new NoneTask("b"));
 
 // Deploy the workflow to the engine
-String workflowId = workflowEngine.deployWorkflow(workflow).getId();
+workflow = workflowEngine.deployWorkflow(workflow);
 
 // Start a new workflow instance
-StartCommand start = new StartCommand()
-  .workflowId(workflowId);
-WorkflowInstance workflowInstance = workflowEngine.startWorkflowInstance(start);
+WorkflowInstance workflowInstance = workflowEngine.startWorkflowInstance(workflow);
 
 assertTrue(workflowInstance.isEnded());
+
 ```
