@@ -1,5 +1,3 @@
-# Effektif
-
 ```java
 // Create the default (in-memory) workflow engine
 WorkflowEngine workflowEngine = new MemoryWorkflowEngineConfiguration()
