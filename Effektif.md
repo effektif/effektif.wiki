@@ -23,4 +23,4 @@ assertTrue(workflowInstance.isEnded());
 
 # Contents
 
-### <Getting-started>
+### [Getting started](Getting-started)
