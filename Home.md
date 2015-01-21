@@ -16,7 +16,8 @@ Workflow workflow = new Workflow()
 workflow = workflowEngine.deployWorkflow(workflow);
 
 // Start a new workflow instance
-WorkflowInstance workflowInstance = workflowEngine.startWorkflowInstance(workflow);
+WorkflowInstance workflowInstance = workflowEngine
+  .startWorkflowInstance(workflow);
 
 assertTrue(workflowInstance.isEnded());
 
