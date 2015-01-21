@@ -1,5 +1,5 @@
 ```java
-// Create the default (in-memory) workflow engine
+// Create the in-memory workflow engine, easy for testing
 WorkflowEngine workflowEngine = new MemoryWorkflowEngineConfiguration()
   .initialize()
   .getWorkflowEngine();
@@ -20,3 +20,4 @@ WorkflowInstance workflowInstance = workflowEngine
 assertTrue(workflowInstance.isEnded());
 
 ```
+
