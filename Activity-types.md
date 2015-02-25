@@ -2,7 +2,7 @@ An activity is part of a process definition that corresponds to a workflow task 
 
 ## User task
 
-![User task](UserTask.png)
+![User task](Activity-types/UserTask.png)
 
 A user task (also called a human task) is work performed by a person who participates in a workflow. In Effektif, a user task includes a form definition, for user tasks that include entering or updating data.
 
