@@ -14,27 +14,26 @@ collaborative BPM modeling.
 
 # Partners
 
-### Zenika, France
-
+### [Zenika, France](http://zenika.com)
 [<img src="logos/zenika.jpg?raw=true" width="200px" />](http://zenika.com)
 
 ### Lunatech, Netherlands
-[![Lunatech](logos/lunatech.png?raw=true | width = 200px)](http://lunatech.com)
+[<img src="logos/lunatech.png?raw=true" width="200px" />](http://lunatech.com)
 
 ### Cupenya (Netherlands)
-[![Cupenya](logos/cupenya.png?raw=true | width = 200px)](http://cupenya.com)
+[<img src="logos/cupenya.png?raw=true" width="150px" />](http://cupenya.com)
 
 ### SapperOne (US)
-[![SapperOne](logos/sapperone.png?raw=true | width = 200px)](http://sapperone.com)
+[<img src="logos/sapperone.png?raw=true" width="200px" />](http://sapperone.com)
 
 ### T-Systems (Germany)
-[![T-Systems](logos/tsystems.png?raw=true | width = 200px)](http://t-systems.com)
+[<img src="logos/tsystems.png?raw=true" width="200px" />](http://t-systems.com)
 
 ### HPI (Germany)
-[![Hasso Plattner Institute](logos/hpi.png?raw=true | width = 200px)](http://hpi.de)
+[<img src="logos/hpi.png?raw=true" width="180px" />)](http://hpi.de)
 
 ### Stevens Institute of Technology (US)
-[![Stevens Institute of Technology](logos/stevens.jpeg?raw=true | width = 200px)](http://http://www.stevens.edu)
+[<img src="logos/stevens.jpeg?raw=true" width="200px" />](http://http://www.stevens.edu)
 
 # Become a partner
 
