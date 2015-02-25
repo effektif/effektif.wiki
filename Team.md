@@ -30,27 +30,27 @@ companies with your Effektif implementation.
 ### [Zenika, France](http://zenika.com)
 [<img src="logos/zenika.jpg?raw=true" width="200px" />](http://zenika.com)
 
-### Lunatech, Netherlands
+### [Lunatech, Netherlands](http://lunatech.com)
 [<img src="logos/lunatech.png?raw=true" width="200px" />](http://lunatech.com)
 
-### Cupenya,Netherlands
+### [Cupenya,Netherlands](http://cupenya.com)
 [<img src="logos/cupenya.png?raw=true" width="150px" />](http://cupenya.com)
 
-### SapperOne, US
+### [SapperOne, US](http://sapperone.com)
 [<img src="logos/sapperone.png?raw=true" width="200px" />](http://sapperone.com)
 
-### T-Systems, Germany
+### [T-Systems, Germany](http://t-systems.com)
 [<img src="logos/tsystems.png?raw=true" width="230px" />](http://t-systems.com)
 
-### HPI, Germany
+### [HPI, Germany](http://hpi.de)
 [<img src="logos/hpi.png?raw=true" width="150px" />)](http://hpi.de)
 
-### Stevens Institute of Technology, US
+### [Stevens Institute of Technology, US](http://http://www.stevens.edu)
 [<img src="logos/stevens.jpeg?raw=true" width="200px" />](http://http://www.stevens.edu)
 
 ## Contact a partner
 
-Send an email to [opensource@effektif.com](mailto:opensource@effektif.com?subject=Can+you+bring+me+in+contact+?) 
+Send an email to [opensource@effektif.com](mailto:opensource@effektif.com?subject=Can you bring me in contact ?) 
 
 ## Become a partner
 
