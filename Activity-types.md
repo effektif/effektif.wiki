@@ -10,11 +10,13 @@ Java API: `com.effektif.workflow.api.activities.UserTask`
 
 BPMN XML:
 
-    <userTask id="prepare" name="Prepare software release">
-      <extensionElements>
-        <effektif:assignee userId="42"/>
-        <effektif:candidate userId="42"/>
-        <effektif:candidate userId="43"/>
-        <effektif:candidate groupId="44"/>
-      </extensionElements>
-    </userTask>
+```xml
+<userTask id="approveRequest" name="Approve vacation request">
+  <extensionElements>
+    <effektif:assignee userId="42"/>
+    <effektif:candidate userId="42"/>
+    <effektif:candidate userId="43"/>
+    <effektif:candidate groupId="44"/>
+  </extensionElements>
+</userTask>
+```
