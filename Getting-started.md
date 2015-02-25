@@ -2,6 +2,9 @@
 
 Simplest way to get started is by declaring this dependency in your pom.xml:
 
+TODO start from memory, easier to get going
+at the end of this page, refer to the other architectural engine types
+
 ```xml
 <dependency> 
   <groupId>com.effektif</groupId>
@@ -14,6 +17,10 @@ That allows you to work with the API, the
 
 effektif-mongo --> effektif-impl --> effektif-api
 
+
+### Your first workflow
+
+TODO show code how to create and run your first workflow
 
 ### Tooling to build workflows
 
