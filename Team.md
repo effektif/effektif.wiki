@@ -1,4 +1,4 @@
-![Effektif](logos/effektif.png?raw=true "Effektif logo")
+![Effektif](logos/effektif.png?raw=true =250x)
 Effektif is a company created by Tom Baeyens and Signavio. It's 
 mission is to bring BPM and workflow to the cloud.  Effektif 
 offers an online service based on this open source project.    
@@ -13,13 +13,27 @@ collaborative BPM modeling.
 
 # Partners
 
-### Zenika (France)
-[![Effektif](logos/effektif.png?raw=true "Effektif logo")](http://zenika.com/)
+### Zenika, France
+[![Zenika](logos/zenika.jpg?raw=true =250x)](http://zenika.com)
 
-Lunatech (Netherlands)
+### Lunatech, Netherlands
+[![Lunatech](logos/lunatech.png?raw=true =250x)](http://lunatech.com)
 
-Cupenya (Netherlands)
+### Cupenya (Netherlands)
+[![Cupenya](logos/cupenya.png?raw=true =250x)](http://cupenya.com)
 
-SapperOne (US)
+### SapperOne (US)
+[![SapperOne](logos/sapperone.png?raw=true =250x)](http://sapperone.com)
 
-T-Systems (Germany)
+### T-Systems (Germany)
+[![T-Systems](logos/tsystems.png?raw=true =250x)](http://t-systems.com)
+
+### HPI (Germany)
+[![Hasso Plattner Institute](logos/hpi.png?raw=true =250x)](http://hpi.de)
+
+### Stevens Institute of Technology (US)
+[![Stevens Institute of Technology](logos/stevens.jpeg?raw=true =250x)](http://http://www.stevens.edu)
+
+# Become a partner
+
+Send an email to [opensource@effektif.com](mailto:opensource@effektif.com) 
