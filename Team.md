@@ -26,7 +26,7 @@ companies with your Effektif implementation.
 # Partners
 
 ### [Signavio, Germany](http://signavio.com)
-[<img src="logos/signavio.png?raw=true" width="200px" />](http://signavio.com)
+[<img src="logos/signavio.png?raw=true" width="200px" />](http://signavio.com) | Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat 
 
 ### [Zenika, France](http://zenika.com)
 [<img src="logos/zenika.jpg?raw=true" width="200px" />](http://zenika.com)
@@ -46,8 +46,8 @@ companies with your Effektif implementation.
 ### [HPI, Germany](http://hpi.de)
 [<img src="logos/hpi.png?raw=true" width="150px" />)](http://hpi.de)
 
-### [Stevens Institute of Technology, US](http://http://www.stevens.edu)
-[<img src="logos/stevens.jpeg?raw=true" width="200px" />](http://http://www.stevens.edu)
+### [Stevens Institute of Technology, US](http://www.stevens.edu)
+[<img src="logos/stevens.jpeg?raw=true" width="200px" />](http://www.stevens.edu)
 
 ## Contact a partner
 
