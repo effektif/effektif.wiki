@@ -1,33 +1,37 @@
-### Maven dependency
+This 2 minute tutorial will get you started with Effektif so you can 
+start coding workflows in your IDE.
 
-Simplest way to get started is by declaring this dependency in your pom.xml:
+The first step is to get the in-memory engine running. At the end of this 
+section we'll provide pointers to working with MongoDB.  
 
-TODO start from memory, easier to get going
-at the end of this page, refer to the other architectural engine types
+### 1. Maven dependency
+
+Declare this dependency in your pom.xml to get started:
+
+TODO publish the release on maven central
 
 ```xml
 <dependency> 
   <groupId>com.effektif</groupId>
-  <artifactId>effektif-mongo</artifactId>
-  <version>1.0.0-SNAPSHOT</version>
+  <artifactId>effektif-effektif-workflow-impl</artifactId>
+  <version>3.0.0-alpha1-SNAPSHOT</version>
 </dependency>
 ```
 
-That allows you to work with the API, the 
+### 2. Copy the example into a class
 
-effektif-mongo --> effektif-impl --> effektif-api
+Put the example code [on the project home page](..) in a test or a main method.
 
+### 3. Run the example
 
-### Your first workflow
+Voila, you should be up and running.
+If you experience a problem, [please create an issue](https://github.com/effektif/effektif-oss/issues/new) 
+so we can fix it. 
 
-TODO show code how to create and run your first workflow
+### 4. Select your engine type
 
-### Tooling to build workflows
+Check out the [different engine types](Workflow-engine-types.md)
 
-Creating workflows can be done in 3 different ways:
+### 5. Start building your own workflow
 
-* __Programatically__: Included in this open source project, see elsewhere in this documentation.
-* __Importing BPMN__: Included in this open source project, see elsewhere in this documentation.
-* __The Effektif online workflow builder__: This requires a free online Effektif developer account.
-
-To use the Effektif online workflow builder, register a free developer account here (TODO).
+Now you're all set to start [building your own workflows](Building-workflows.md).
