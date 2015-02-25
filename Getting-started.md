@@ -1,5 +1,5 @@
 This 2 minute tutorial will get you started with Effektif so you can 
-start coding workflows in your IDE.
+start coding workflows in Java with your favorite IDE.
 
 The first step is to get the in-memory engine running. At the end of this 
 section we'll provide pointers to working with MongoDB.  

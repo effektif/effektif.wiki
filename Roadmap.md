@@ -5,6 +5,7 @@
 * Initial documentation
 * First alpha release
 
+Included:
 - [x] simple api 
   - [x] easy to use fluent api
   - [x] easy programmable creation and deployment of process models
@@ -42,8 +43,9 @@
 
 * July 1st
 * Free online workflow builder tool
+* DataSource & activity adapters
 * First beta release
-* Extensive documentation
+* Enhanced documentation
 
 # Phase 3
 

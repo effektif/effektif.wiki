@@ -1,4 +1,4 @@
-<img src="logos/effektif.png?raw=true" width="200px" />
+[<img src="logos/effektif.png?raw=true" width="200px" />](http://effektif.com)
 
 Effektif is a company created by Tom Baeyens and Signavio. 
 Previously Tom Baeyens was the founder of created jBPM and Activiti.
@@ -8,12 +8,13 @@ usage of cloud services. It's the mission of Effektif to make
 Business Process Management (BPM) easier and make it available 
 as a service on the cloud.  
 
-Effektif offers an online service based on this open source project. This 
+We like to be transparent about our business model. This 
 open source project is the complete engine without limitations.
 Also Effektif offers (soon) a free version of it's intuitive workflow 
-builder so that open source users can create and export their workflows.
+builder so that open source users can create and export their workflows
+if they prefer that over writing workflows in Java or BPMN.
 
-Effektif's business model is focused on the hosting and tooling around 
+Effektif's business model is focused on the hosting and tools on top of  
 the open source engine.  The following services require a paid subscription:
  * Running workflows in an online account
  * Support on the open source engine
@@ -25,7 +26,7 @@ companies with your Effektif implementation.
 # Partners
 
 ### [Signavio, Germany](http://signavio.com)
-[<img src="logos/zenika.jpg?raw=true" width="200px" />](http://signavio.com)
+[<img src="logos/signavio.png?raw=true" width="200px" />](http://signavio.com)
 
 ### [Zenika, France](http://zenika.com)
 [<img src="logos/zenika.jpg?raw=true" width="200px" />](http://zenika.com)
@@ -50,8 +51,8 @@ companies with your Effektif implementation.
 
 ## Contact a partner
 
-Send an email to [opensource@effektif.com](mailto:opensource@effektif.com?subject=Can you bring me in contact ?) 
+Send an email to [opensource@effektif.com](mailto:info@effektif.com?subject=Contact open source partner) 
 
 ## Become a partner
 
-Send an email to [opensource@effektif.com](mailto:opensource@effektif.com?subject=Partnership) 
+Send an email to [opensource@effektif.com](mailto:info@effektif.com?subject=Partnership open source) 

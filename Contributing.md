@@ -17,4 +17,11 @@ contribution accepted.
 ### General pointers for contributing
 
 [Github's contributing to open source](https://guides.github.com/activities/contributing-to-open-source/)
-[How to ask questions the smart way](http://catb.org/~esr/faqs/smart-questions.html)
+
+### Coding guidelines
+
+In the codebase, there are 2 files with templates and coding style that 
+work for eclipse and IntelliJ
+
+* `files/eclipse.java.codestyle.codetemplates.xml` 
+* `files/eclipse.java.codestyle.formatter.xml`
