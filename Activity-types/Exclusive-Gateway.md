@@ -1,4 +1,4 @@
-![Exclusive Gateway](Exclusive-Gateway.png)
+![Exclusive Gateway](Activity-types/Exclusive-Gateway.png)
 
 
 

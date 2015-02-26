@@ -1,4 +1,4 @@
-![User task](User-Task.png)
+![User task](Activity-types/User-Task.png)
 
 A user task (also called a human task) is work performed by a person who participates in a workflow. In Effektif, a user task includes a form definition, for user tasks that include entering or updating data.
 

@@ -1,4 +1,4 @@
-![Parallel Gateway](Parallel-Gateway.png)
+![Parallel Gateway](Activity-types/Parallel-Gateway.png)
 
 
 

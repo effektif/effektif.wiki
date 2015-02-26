@@ -1,4 +1,4 @@
-![Task](Task.png)
+![Task](Activity-types/Task.png)
 
 
 

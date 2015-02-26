@@ -1,4 +1,4 @@
-![Email Task](Email-Task.png)
+![Email Task](Activity-types/Email-Task.png)
 
 
 

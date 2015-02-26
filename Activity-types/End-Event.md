@@ -1,4 +1,4 @@
-![End Event](End-Event.png)
+![End Event](Activity-types/End-Event.png)
 
 
 

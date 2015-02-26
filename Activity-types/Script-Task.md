@@ -1,4 +1,4 @@
-![Script Task](Script-Task.png)
+![Script Task](Activity-types/Script-Task.png)
 
 
 

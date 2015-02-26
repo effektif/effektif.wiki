@@ -1,4 +1,4 @@
-![Start Event](Start-Event.png)
+![Start Event](Activity-types/Start-Event.png)
 
 
 
