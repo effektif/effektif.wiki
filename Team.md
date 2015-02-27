@@ -1,7 +1,7 @@
 [<img src="logos/effektif.png?raw=true" width="200px" />](http://effektif.com)
 
 Effektif is a company created by [Tom Baeyens](https://twitter.com/tombaeyens) and [Signavio](http://www.signavio.com). 
-Previously Tom Baeyens was the founder of the jBPM and Activiti projects.
+Previously, Tom Baeyens founded the jBPM and Activiti projects.
 This Effektif open source project provides a new engine that
 can not only be used as an embedded library, but which is also the basis for scalable 
 cloud services. Effektif’s mission is to make 
