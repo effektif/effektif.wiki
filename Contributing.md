@@ -20,8 +20,9 @@ contribution accepted.
 
 ### Coding guidelines
 
-In the code, there are two files with templates and coding style that 
-work for Eclipse and IntelliJ:
+In the code, there are files with Eclipse code templates and code formatter settings:
 
 * `files/eclipse.java.codestyle.codetemplates.xml` 
 * `files/eclipse.java.codestyle.formatter.xml`
+
+You can import the formatter settings into IntelliJ IDEA via _Settings / Editor / Code Style / Java / Manage / Import… / Eclipse XML Profile_.
