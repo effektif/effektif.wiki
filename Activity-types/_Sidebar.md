@@ -1,3 +1,7 @@
+[[Home]] / [[Activity types]]
+
+----
+
 **[[Call Activity]]**  
 **[[Email Task]]**  
 **[[Embedded Subprocess]]**  

@@ -1,8 +1,4 @@
-
-
-Attribute | Type | Description
-----------|------|-------------
-
+A receive task waits until a message is received.
 
 ### Java API
 
@@ -12,10 +8,13 @@ Attribute | Type | Description
 
 ```json
 {
+  "type" : "receiveTask",
+  "id" : "buildComplete"
 }
 ```
 
 ### BPMN XML
 
 ```xml
+<receiveTask id="buildComplete"/>
 ```

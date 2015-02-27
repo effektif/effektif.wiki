@@ -3,10 +3,6 @@
 A start event activates its outgoing flow.
 A process may have zero or more start events.
 
-Attribute | Type | Description
-----------|------|-------------
-
-
 ### Java API
 
 `com.effektif.workflow.api.activities.StartEvent`
@@ -15,6 +11,8 @@ Attribute | Type | Description
 
 ```json
 {
+  "type" : "startEvent",
+  "id" : "codeComplete"
 }
 ```
 

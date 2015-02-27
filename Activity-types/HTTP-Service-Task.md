@@ -1,9 +1,5 @@
 An HTTP service task is a [[service task]] that consists of an HTTP interface.
 
-Attribute | Type | Description
-----------|------|-------------
-
-
 ### Java API
 
 `com.effektif.workflow.api.activities.HttpServiceTask`
@@ -12,6 +8,8 @@ Attribute | Type | Description
 
 ```json
 {
+  "type" : "httpServiceTask",
+  "id" : "publishReleaseNotes"
 }
 ```
 

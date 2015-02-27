@@ -2,10 +2,6 @@
 
 An exclusive gateway is used to fork and join sequence flows for conditionally executing tasks.
 
-Attribute | Type | Description
-----------|------|-------------
-
-
 ### Java API
 
 `com.effektif.workflow.api.activities.ExclusiveGateway`
@@ -14,6 +10,9 @@ Attribute | Type | Description
 
 ```json
 {
+  "type" : "exclusiveGateway",
+  "id" : "fork",
+  "defaultTransitionId" : "proceed"
 }
 ```
 

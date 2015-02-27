@@ -1,8 +1,9 @@
 A call activity invokes another workflow and ends when the other workflow instance completes.
 
 Attribute | Type | Description
-----------|------|-------------
-
+---------|------|-------------
+sub-workflow | workflow ID | The workflow that this activity invokes.
+sub-workflow source | BPMN ID | The sub-workflow’s external ID.
 
 ### Java API
 
@@ -12,6 +13,10 @@ Attribute | Type | Description
 
 ```json
 {
+  "type" : "call",
+  "id" : "runTests",
+  "subWorkflowId" : "releaseTests1",
+  "subWorkflowSource" : "releaseTests"
 }
 ```
 

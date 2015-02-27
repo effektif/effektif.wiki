@@ -4,10 +4,6 @@ An end event completes the incoming flow,
 and ends the whole workflow if there are no other active flows.
 A process may have zero or more start events.
 
-Attribute | Type | Description
-----------|------|-------------
-
-
 ### Java API
 
 `com.effektif.workflow.api.activities.EndEvent`
@@ -16,6 +12,8 @@ Attribute | Type | Description
 
 ```json
 {
+  "type" : "endEvent",
+  "id" : "releaseComplete"
 }
 ```
 

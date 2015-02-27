@@ -3,10 +3,6 @@
 This task doesn't do anything, it just continues (aka no-op, or pass-through).
 This is used while developing process models as a placeholder for another activity type.
 
-Attribute | Type | Description
-----------|------|-------------
-
-
 ### Java API
 
 `com.effektif.workflow.api.activities.NoneTask`
@@ -15,10 +11,13 @@ Attribute | Type | Description
 
 ```json
 {
+  "type" : "noneTask",
+  "id" : "verifyRequirements"
 }
 ```
 
 ### BPMN XML
 
 ```xml
+<task id="verifyRequirements"/>
 ```

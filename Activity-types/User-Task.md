@@ -22,6 +22,43 @@ escalate to | User ID | User to assign the task to when escalating.
 
 ```json
 {
+  "type" : "userTask",
+  "id" : "smokeTest",
+  "candidateIds" : [ {
+    "value" : "dev"
+  } ],
+  "form" : {
+    "description" : "Try to break stuff!",
+    "buttons" : [ "Pass", "Fail" ],
+    "fields" : [ {
+      "key" : "tester",
+      "name" : "Tester",
+      "readOnly" : false,
+      "required" : false,
+      "type" : {
+        "id" : "text"
+      }
+    } ]
+  },
+  "duedate" : {
+    "time" : 1,
+    "unit" : "hours"
+  },
+  "reminder" : {
+    "time" : 2,
+    "unit" : "hours"
+  },
+  "reminderRepeat" : {
+    "time" : 30,
+    "unit" : "minutes"
+  },
+  "escalate" : {
+    "time" : 4,
+    "unit" : "hours"
+  },
+  "escalateToId" : {
+    "value" : "bofh"
+  }
 }
 ```
 

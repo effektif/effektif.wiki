@@ -1,10 +1,10 @@
 ![Script Task](Activity-types/Script-Task.png)
 
-A script task contains code that will be executed by the process engine.
+A script task contains JavaScript code that will be executed by the process engine.
 
 Attribute | Type | Description
 ----------|------|-------------
-
+script | text | Script source code.
 
 ### Java API
 
@@ -14,6 +14,15 @@ Attribute | Type | Description
 
 ```json
 {
+  "type" : "scriptTask",
+  "id" : "postToTeamChat",
+  "script" : {
+    "language" : "javascript",
+    "script" : "console.log('TODO');",
+    "mappings" : {
+      "Version" : "version"
+    }
+  }
 }
 ```
 

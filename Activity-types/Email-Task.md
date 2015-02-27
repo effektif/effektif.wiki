@@ -6,7 +6,19 @@ A service task is an appropriate mapping because you can think of sending an ema
 
 Attribute | Type | Description
 ----------|------|-------------
-
+to addresses | list of text | Email addresses to send the email to.
+to users | list of User ID | Effektif users to send the email to.
+to groups | list of Group ID | Effektif organisation groups to send the email to.
+CC addresses | list of text | Email addresses to CC.
+CC users | list of User ID | Effektif users to CC.
+CC groups | list of Group ID | Effektif organisation groups to CC.
+BCC addresses | list of text | Email addresses to BCC.
+BCC users | list of User ID | Effektif users to BCC.
+BCC groups | list of Group ID | Effektif organisation groups to BCC.
+subject | text | Email subject line.
+text body | text | Email plain text body.
+HTML body | text | Email HTML body.
+attachments | list of File | Email attachments.
 
 ### Java API
 
@@ -16,6 +28,29 @@ Attribute | Type | Description
 
 ```json
 {
+  "type" : "email",
+  "fromEmailAddress" : {
+    "value" : "effektif@example.org"
+  },
+  "toEmailAddresses" : [ {
+    "value" : "releases@example.org"
+  } ],
+  "toGroupIds" : [ {
+    "value" : "releases"
+  } ],
+  "ccEmailAddresses" : [ {
+    "value" : "dev@example.org"
+  } ],
+  "bccEmailAddresses" : [ {
+    "value" : "archive@example.org"
+  } ],
+  "subject" : "New release",
+  "bodyText" : "A new version has been deployed on production.",
+  "attachments" : [ {
+    "value" : {
+      "id" : "releaseNotes"
+    }
+  } ]
 }
 ```
 

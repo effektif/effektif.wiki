@@ -1,9 +1,5 @@
 An embedded subprocess invokes a workflow that is embedded in another workflow.
 
-Attribute | Type | Description
-----------|------|-------------
-
-
 ### Java API
 
 `com.effektif.workflow.api.activities.EmbeddedSubprocess`
@@ -12,11 +8,13 @@ Attribute | Type | Description
 
 ```json
 {
+  "type" : "embeddedSubprocess",
+  "id" : "tagRelease"
 }
 ```
 
 ### BPMN XML
 
 ```xml
-<subProcess id="increaseVacationAllowance"/>
+<subProcess id="tagRelease"/>
 ```

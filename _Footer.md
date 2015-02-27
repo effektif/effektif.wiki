@@ -1,1 +1,1 @@
-Effektif wiki / [Home](Home)
+Effektif wiki / [[Home]]
