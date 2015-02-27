@@ -10,11 +10,11 @@ This is the most common engine type for embedded usage.
 You deploy your workflows from the classpath into memory.
 Only the worfklow instances are stored in the database.
 
-MongoMemoryConfiguration stores the workflows in memory (not in the database).  
+`MongoMemoryConfiguration` stores the workflows in memory (not in the database).  
 This means you have to deploy your workflows each time on startup.
 
-Using this configuration, you have to ensure that the deployed workflows 
-contain an id.  
+Using this configuration, you have to ensure that each deployed workflow 
+contains an ID.  
 
 ### MongoDB workflow engine
 
@@ -30,10 +30,10 @@ TaskService taskService = configuration.getTaskService();
 This engine stores both the workflows and the workflow instances 
 in the database.
 
-The MongoDB workflow engine is stateless.  Meaning you can 
+The MongoDB workflow engine is stateless, which means you can 
 run multiple workflow engines at the same time on the same 
 MongoDB database.  Executable workflows are cached in memory 
-and only re-loaded from the db after restarting a workflow engine.   
+and only reloaded from the database after restarting a workflow engine.   
 
 ### Test workflow engine
 
@@ -43,8 +43,8 @@ WorkflowEngine workflowEngine = configuration.getWorkflowEngine();
 TaskService taskService = configuration.getTaskService();
 ```
 
-The test configuration derives from the in-memory configuration
-and ensures that all asynchronous work is performed synchronous.
+The test configuration is based on the in-memory configuration
+and ensures that all asynchronous work is performed synchronously.
 This way, tests can rely on work being done without dealing 
 with concurrency. 
 
@@ -57,4 +57,4 @@ TaskService taskService = configuration.getTaskService();
 ```
 
 The in-memory configuration uses maps as storage.
-No serialization / deserialization is performed. 
+No serialisation or deserialisation is performed. 
