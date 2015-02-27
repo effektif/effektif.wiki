@@ -1,4 +1,4 @@
-**[[Call]]**  
+**[[Call Activity]]**  
 **[[Email Task]]**  
 **[[Embedded Subprocess]]**  
 **[[End Event]]**  
