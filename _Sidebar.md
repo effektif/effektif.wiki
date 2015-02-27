@@ -1,3 +1,7 @@
+**[[Home]]**
+
+----
+
 **[[Activity types]]**  
 **[[Advanced features]]**  
 **[[Building the sources]]**  

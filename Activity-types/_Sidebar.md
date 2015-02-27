@@ -1,4 +1,4 @@
-[[Home]] / [[Activity types]]
+**[[Home]] / [[Activity types]]**
 
 ----
 
