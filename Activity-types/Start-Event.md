@@ -1,6 +1,7 @@
 ![Start Event](Activity-types/Start-Event.png)
 
-
+A start event activates its outgoing flow.
+A process may have zero or more start events.
 
 Attribute | Type | Description
 ----------|------|-------------
@@ -20,4 +21,5 @@ Attribute | Type | Description
 ### BPMN XML
 
 ```xml
+<startEvent id="theStart"/>
 ```

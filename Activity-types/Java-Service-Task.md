@@ -1,4 +1,4 @@
-
+A Java service task is a [[service task]] that invokes a Java method.
 
 Attribute | Type | Description
 ----------|------|-------------

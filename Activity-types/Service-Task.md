@@ -1,4 +1,4 @@
-
+A service task is a call to code that will execute outside the service engine.
 
 Attribute | Type | Description
 ----------|------|-------------
@@ -18,4 +18,5 @@ Attribute | Type | Description
 ### BPMN XML
 
 ```xml
+<serviceTask id="updateStatistics">
 ```

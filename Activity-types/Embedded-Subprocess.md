@@ -1,4 +1,4 @@
-
+An embedded subprocess invokes a workflow that is embedded in another workflow.
 
 Attribute | Type | Description
 ----------|------|-------------
@@ -18,4 +18,5 @@ Attribute | Type | Description
 ### BPMN XML
 
 ```xml
+<subProcess id="increaseVacationAllowance"/>
 ```

@@ -1,4 +1,4 @@
-
+A call activity invokes another workflow and ends when the other workflow instance completes.
 
 Attribute | Type | Description
 ----------|------|-------------
@@ -18,4 +18,5 @@ Attribute | Type | Description
 ### BPMN XML
 
 ```xml
+<callActivity id="investigateRequest"/>
 ```
