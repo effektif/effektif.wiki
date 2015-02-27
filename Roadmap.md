@@ -1,4 +1,4 @@
-# Phase 1
+## Phase 1
 
 * First alpha release
 * 16 March 2015
@@ -39,7 +39,7 @@ Included:
   - [x] static value
   - [x] variable & expression binding 
 
-# Phase 2
+## Phase 2
 
 * First beta release
 * 1 July 2015
@@ -47,7 +47,7 @@ Included:
 * DataSource & activity adapters
 * Enhanced documentation
 
-# Phase 3
+## Phase 3
 
 * 1 October 2015
 * GA release
