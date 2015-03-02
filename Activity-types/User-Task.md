@@ -13,7 +13,7 @@ reminder | interval | When to send the assignee a reminder to complete the task;
 reminder repeat | interval | When to send repeated reminders; can be used for follow-up notifications.
 escalation | interval | When to escalate the task by assigning the task to another user.
 escalate to | User ID | User to assign the task to when escalating.
-task name | String | Display name, used if the base activity type name is not specified
+task name | text | Display name, used if the base activity type name is not specified
 
 ### Java API
 
