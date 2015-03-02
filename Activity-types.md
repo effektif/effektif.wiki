@@ -14,3 +14,11 @@ An activity is part of a process definition that corresponds to a workflow task 
 * [[Start Event]]
 * [[Task]]
 * [[User Task]]
+
+Some attributes are common to all activity types
+
+Attribute | Type | Description
+----------|------|-------------
+id | text | Unique ID, corresponding to the BPMN ID
+name | text | Task name as used in the process model
+description | text | Explanation of the task, corresponding to BPMN ‘documentation’
