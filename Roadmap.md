@@ -1,7 +1,7 @@
 ## Phase 1
 
-* First alpha release
 * 16 March 2015
+* First alpha release
 * Source code availability
 * Initial documentation in the GitHub wiki
 
