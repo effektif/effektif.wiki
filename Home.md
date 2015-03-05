@@ -7,9 +7,9 @@
 
 ## Developer guide
 
-* [[Cases and tasks]]
 * [[Activity types]]
 * [[Advanced features]]
 * [[Building the sources]]
 * [[Building workflows]]
+* [[Cases and tasks]]
 * [[Workflow engine types]]
