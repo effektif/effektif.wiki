@@ -6,11 +6,7 @@ To configure the runtime workflow engine, programmatically create a `com.effekti
 
 You can use your own preferred mechanism to externalise configuration values instead of hard-coding them, such as reading environment variables and using a properties file to specify defaults.
 
-## Provided configurations
-
-* `MongoConfiguration` - uses MongoDB for persistence
-* `MemoryConfiguration` - stores everything in memory (in hash maps) instead of using external persistence
-* `TestConfiguration` - a `MemoryConfiguration` that executes workflows synchronously for deterministic behaviour, and uses `TestEmailService`, which stores ‘sent’ mails in memory for later inspection instead of actually sending them
+[[Workflow engine types]] explains the built-in configurations you can use.
 
 ## Service configuration
 
