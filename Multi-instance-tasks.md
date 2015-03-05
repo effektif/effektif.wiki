@@ -6,3 +6,17 @@ In Effektif, several [[activity types]] support this case with _multi-instance_ 
 * [[Call Activity]]
 * [[Email Task]]
 * [[User Task]]
+
+## Creating multi-instance tasks
+
+You can add multi-instance tasks to your workflow using the Java API, as shown in the following example.
+
+```java
+Workflow workflow = new Workflow()
+  .variable("servers", new ListType(new TextType()))
+  .activity("deploy-release", new UserTask()
+    .taskName("Deploy on {{serverName}}")
+    .multiInstance(new MultiInstance()
+      .valuesExpression("servers")
+      .variable("serverName", new TextType())));
+```
