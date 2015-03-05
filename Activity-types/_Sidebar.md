@@ -2,6 +2,7 @@
 
 ----
 
+**[[Adapter Activity]]**  
 **[[Call Activity]]**  
 **[[Email Task]]**  
 **[[Embedded Subprocess]]**  
