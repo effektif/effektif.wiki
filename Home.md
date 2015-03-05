@@ -12,4 +12,5 @@
 * [[Building the sources]]
 * [[Building workflows]]
 * [[Cases and tasks]]
+* [[Runtime configuration]]
 * [[Workflow engine types]]
