@@ -1,7 +1,11 @@
-After you have designed a process model and deployed it in the process engine, you can run the process. Running the process results in tasks and (optionally) cases.
+After you have designed a workflow and deployed it in the workflow engine, you can run the workflow. Running the process results in tasks and (optionally) cases.
 
 ## Tasks
 
-Tasks are like items in a to-do list. A [[user task]] represents some work that someone has to do, and can be assigned to a person. A [[script task]], on the other hand, is code that the process engine will execute automatically. _User task_ and _script task_ are among the [[activity types]] that you use in a process model.
+Tasks are like items in a to-do list. A [[user task]] represents some work that someone has to do, and can be assigned to a person. A [[script task]], on the other hand, is code that the workflow engine will execute automatically.
 
-During process execution, the process engine creates a task for each activity in the process model, when that activity becomes active.
+When you execute the workflow, the workflow engine creates a task each time an activity in the workflow model becomes active. In your application, these tasks might populate to-do lists for their assignees and candidates.
+
+## Cases
+
+You can optionally wrap a workflow execution’s tasks in a _case_.
