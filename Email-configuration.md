@@ -14,4 +14,3 @@ configuration.get(EmailServiceImpl.class)
 
 The `EmailServiceImpl` methods, such as `host` and `ssl`, override or set the default values.
 
-You can use your own preferred mechanism to externalise configuration values instead of hard-coding them, such as reading environment variables and using a properties file to specify defaults.
