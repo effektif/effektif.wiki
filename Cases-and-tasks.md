@@ -6,14 +6,16 @@ Tasks are like items in a to-do list. A [[user task]] represents some work that 
 
 When you execute the workflow, the workflow engine creates a task each time it executes an activity in the workflow. In your application, these tasks might populate to-do lists for their assignees and candidates.
 
-## Subtasks
+### Subtasks
 
-Tasks exist in a hierarchy.
+Tasks exist in a hierarchy; subtasks are just tasks that have a parent task.
+
+### Workflow variable scope
+
+Each task (and subtask) defines a workflow variable scope within the workflow. A workflow variable’s scope is either a task, in the task hierarchy, or the whole workflow.
 
 ## Cases
 
-You can optionally wrap a workflow execution’s tasks in a _case_.
+A software release workflow model, for example, might have users tasks like _Test release_ and _Deploy release_, which happen sequentially. Executing this workflow executes these activities: the workflow engine first creates the task _Test release 4.2_ followed later by _Deploy release 4.2_. For some applications, it is useful to have a representation of the whole _Version 4.2 release_ workflow that isn’t itself a task. This is a _case_.
 
-A case is a special kind of top-level task. Unlike tasks and subtasks, cases don’t involve actual work.
-
-> TODO: describe the functionality you would build with a case
+In Effektif, you can optionally wrap a workflow execution’s tasks in a case. Conceptually, a case is a ‘collaboration’ space for one workflow. In the example, each software release is a case, with data like a version number, and tasks that are the actual work. A case is a special kind of top-level task. Unlike tasks and subtasks, cases don’t involve actual work.
