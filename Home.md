@@ -2,7 +2,7 @@
 
 * [[Getting started]]
 * [[Contributing]]
-* [[Roadmap]]
+* [[Road map]]
 * [[Team]]
 
 ## Developer guide
