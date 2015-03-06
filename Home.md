@@ -11,7 +11,7 @@
 * [[Advanced features]]
 * [[Building the sources]]
 * [[Building workflows]]
-* [[Cases and tasks]]
+* [[Tasks and cases]]
 * [[Multi-instance tasks]]
 * [[Runtime configuration]]
 * [[Workflow engine types]]
