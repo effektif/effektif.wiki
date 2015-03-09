@@ -15,6 +15,7 @@
 * [[Advanced features]]
 * [[Building the sources]]
 * [[Building workflows]]
+* [[Expressions]]
 * [[Tasks and cases]]
 * [[Multi-instance tasks]]
 * [[Runtime configuration]]
