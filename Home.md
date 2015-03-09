@@ -16,6 +16,7 @@
 * [[Building the sources]]
 * [[Building workflows]]
 * [[Expressions]]
+* [[Forms]]
 * [[Tasks and cases]]
 * [[Multi-instance tasks]]
 * [[Runtime configuration]]
