@@ -1,7 +1,6 @@
 ## Project overview
 
 * [[Getting started]]
-* [[Contributing]]
 * [[Road map]]
 * [[Team]]
 
@@ -15,3 +14,7 @@
 * [[Multi-instance tasks]]
 * [[Runtime configuration]]
 * [[Workflow engine types]]
+
+## Developer guide
+
+* [[Contributing]]
