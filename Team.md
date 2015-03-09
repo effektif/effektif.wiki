@@ -10,8 +10,8 @@ as a service in the cloud.
 
 We like to be transparent about our business model. This 
 open source project is the complete engine without limitations.
-Also Effektif will (soon) offer a free version of its intuitive workflow 
-builder that open source users will be able to use to create and export their workflows,
+Also Effektif will (soon) offer a free online account that includes the intuitive workflow 
+builder. Open source engine users will be able to use to create and export their workflows,
 if they prefer that over writing workflows in Java or BPMN.
 
 Effektif’s business model is focused on hosting and providing tools on top of  
