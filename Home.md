@@ -4,6 +4,11 @@
 * [[Road map]]
 * [[Team]]
 
+## Help
+
+* Using Effektif - [Stack Overflow questions tagged ‘effektif’](http://stackoverflow.com/questions/tagged/effektif)
+* Developer chat room - TBA
+
 ## User guide
 
 * [[Activity types]]
