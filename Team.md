@@ -46,9 +46,6 @@ companies with your Effektif implementation.
 ### [HPI, Germany](http://hpi.de)
 [<img src="logos/hpi.png?raw=true" width="150px" />)](http://hpi.de)
 
-### [Stevens Institute of Technology, US](http://www.stevens.edu)
-[<img src="logos/stevens.jpeg?raw=true" width="200px" />](http://www.stevens.edu)
-
 ## Contacting a partner
 
 Send an email to [opensource@effektif.com](mailto:info@effektif.com?subject=Contact open source partner).
