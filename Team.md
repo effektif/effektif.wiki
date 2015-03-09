@@ -46,10 +46,8 @@ companies with your Effektif implementation.
 ### [HPI, Germany](http://hpi.de)
 [<img src="logos/hpi.png?raw=true" width="150px" />)](http://hpi.de)
 
-## Contacting a partner
+## Partner contact
 
-Send an email to [opensource@effektif.com](mailto:info@effektif.com?subject=Contact open source partner).
-
-## Becoming a partner
-
-Send an email to [opensource@effektif.com](mailto:info@effektif.com?subject=Partnership open source).
+To contact one of these partners, 
+or to become a partner yourself to be listed on this page:
+Send an email to [opensource@effektif.com](mailto:info@effektif.com?subject=Partners).
