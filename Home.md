@@ -5,7 +5,7 @@
 * [[Road map]]
 * [[Team]]
 
-## Developer guide
+## User guide
 
 * [[Activity types]]
 * [[Advanced features]]
