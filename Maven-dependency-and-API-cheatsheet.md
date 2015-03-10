@@ -48,7 +48,8 @@ which keeps the workflows in memory
 and stores the workflow instances in the database.
 You can use this to maintain your workflows in your Java code source. 
 
-see __[[Workflow engine types]]__ for more information about workflow engine types 
+See [[Workflow engine types]] 
+for more information about workflow engine types 
 and their workflow deployment strategies.
 
 ### 3. Deploying a workflow
@@ -74,10 +75,12 @@ String workflowId = workflowEngine
   .getWorkflowId();
 ```
 
-See __[[Building workflows]]__ for more information on what you can do in workflows and 
+See [[Building workflows]] 
+for more information on what you can do in workflows and 
 how to build them.
 
-See __[[Workflow engine types]]__ for an overview of he workflow deployment strategies,
+See [[Workflow engine types]] 
+for an overview of he workflow deployment strategies,
 which depend on the type of workflow engine configuration.
 
 ### 4. Starting a workflow instance
