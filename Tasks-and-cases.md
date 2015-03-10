@@ -14,6 +14,14 @@ Tasks exist in a hierarchy; subtasks are just tasks that have a parent task.
 
 Each task (and subtask) defines a workflow variable scope within the workflow. A workflow variable’s scope is either a task, in the task hierarchy, or the whole workflow.
 
+### Task names
+
+When you execute a workflow, each task created from a [[user task]] has a name that can come from one of three sources, in order of priority:
+
+1. the `UserTask.taskName` property, which is a a text template that can use variables to make a dynamic name, if specified
+2. the `UserTask.name` property, which is a fixed display name, if specified
+3. the task ID, which is required, otherwise.
+
 ## Cases
 
 A software release workflow model, for example, might have users tasks like _Test release_ and _Deploy release_, which happen sequentially. Executing this workflow executes these activities: the workflow engine first creates the task _Test release 4.2_ followed later by _Deploy release 4.2_. For some applications, it is useful to have a representation of the whole _Version 4.2 release_ workflow that isn’t itself a task. This is a _case_.
