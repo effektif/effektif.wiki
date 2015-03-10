@@ -1,46 +1,52 @@
-### MongoDB / Memory workflow engine
+This page lists the different workflow engine configurations and explain 
+the strategies how how to deploy and update workflows. 
+
+### Mongo-memory configuration
 
 ```java
-Configuration configuration = new MongoMemoryConfiguration();
-WorkflowEngine workflowEngine = configuration.getWorkflowEngine();
-TaskService taskService = configuration.getTaskService();
+Configuration configuration = new MongoMemoryConfiguration()
+  .server("db1.example.com")
+  .server("db2.example.com")
+  .databaseName("databasename")
+  .authentication("username", "password", "database");
+  
+// deploy your workflows when your app boots up
 ```
 
-This is the most common engine type for embedded usage.
-You deploy your workflows from the classpath into memory.
-Only the worfklow instances are stored in the database.
+This is an interesting type for embedded usage.
+The workflows are stored in memory and and workflow instances are stored in the database. 
+You can maintain your workflows defined in your Java code and deploy 
+from there into memory.
 
-`MongoMemoryConfiguration` stores the workflows in memory (not in the database).  
-This means you have to deploy your workflows each time on startup.
+When using `MongoMemoryConfiguration` you have to deploy your workflows each time 
+on startup of your application as indicated in the code comment.
 
 Using this configuration, you have to ensure that each deployed workflow 
-contains an ID.  
+contains an ID.
 
-### MongoDB workflow engine
+### Mongo configuration
 
 ```java
-// by default it's localhost, 27017
 Configuration configuration = new MongoConfiguration()
   .server("db1.example.com")
-  .server("db2.example.com");
-WorkflowEngine workflowEngine = configuration.getWorkflowEngine();
-TaskService taskService = configuration.getTaskService();
+  .server("db2.example.com")
+  .databaseName("databasename")
+  .authentication("username", "password", "database");
 ```
 
 This engine stores both the workflows and the workflow instances 
 in the database.
 
 The MongoDB workflow engine is stateless, which means you can 
-run multiple workflow engines at the same time on the same 
-MongoDB database.  Executable workflows are cached in memory 
-and only reloaded from the database after restarting a workflow engine.   
+run multiple workflow engines in a cluster at the same time on 
+the same MongoDB database.  Executable workflows are cached in memory 
+and only reloaded from the database after restarting a workflow engine
+or after the workflow cache evicted them.   
 
-### Test workflow engine
+### Test configuration
 
 ```java
 Configuration configuration = new TestConfiguration();
-WorkflowEngine workflowEngine = configuration.getWorkflowEngine();
-TaskService taskService = configuration.getTaskService();
 ```
 
 The test configuration is based on the in-memory configuration
@@ -52,8 +58,6 @@ with concurrency.
 
 ```java
 Configuration configuration = new MemoryConfiguration();
-WorkflowEngine workflowEngine = configuration.getWorkflowEngine();
-TaskService taskService = configuration.getTaskService();
 ```
 
 The in-memory configuration uses maps as storage.
