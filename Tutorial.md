@@ -13,7 +13,25 @@ Before you start writing code, create a new empty Maven project using your IDE o
 Add the following Maven configuration file, to specify the Effektif dependency.
 
 ```xml
+<?xml version="1.0" encoding="UTF-8"?>
 <!-- /pom.xml -->
+<project xmlns="http://maven.apache.org/POM/4.0.0"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://maven.apache.org/POM/4.0.0
+         http://maven.apache.org/maven-v4_0_0.xsd">
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>com.effektif.example</groupId>
+  <artifactId>tutorial</artifactId>
+  <version>0.1</version>
+  <name>Tutorial</name>
+  <dependencies>
+    <dependency> 
+      <groupId>com.effektif</groupId>
+      <artifactId>effektif-workflow-impl</artifactId>
+      <version>3.0.0-alpha1-SNAPSHOT</version>
+    </dependency>
+  </dependencies>
+</project>
 ```
 
 ## Define a workflow using the Java API
@@ -45,6 +63,13 @@ public class SoftwareRelease {
       .bodyText("Enjoy!"));
 }
 ```
+
+Compile the project to check that the dependencies are working:
+
+    mvn compile
+
+Now you are ready to deploy this workflow in a running workflow engine.
+
 
 ## Starting the workflow engine and deploying the workflow
 
@@ -78,4 +103,3 @@ command line interface to list workflows…
 ## Completing tasks
 
 `complete` command…
-
