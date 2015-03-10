@@ -27,6 +27,7 @@ In Effektif, you can define a workflow using either BPMN XML or using the Java A
 Add the following Java class to define the workflow.
 
 ```java
+// /src/main/java/SoftwareRelease.java
 import com.effektif.workflow.api.activities.EmailTask;
 import com.effektif.workflow.api.activities.UserTask;
 import com.effektif.workflow.api.workflow.Workflow;
@@ -44,3 +45,37 @@ public class SoftwareRelease {
       .bodyText("Enjoy!"));
 }
 ```
+
+## Starting the workflow engine and deploying the workflow
+
+main class…
+
+> Note: alternatively, you could put this code in a unit test, or use an action-based MVC web application framework and put the code in an action method.
+
+memory configuration
+
+> Note: other configuration options…
+
+
+## Querying the workflow engine
+
+command line interface to list workflows…
+
+`workflows ` command…
+
+
+## Executing the workflow
+
+`start` command…
+
+
+## Using the `TaskService`
+
+`tasks` command…
+
+`task` command…
+
+## Completing tasks
+
+`complete` command…
+
