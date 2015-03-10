@@ -1,4 +1,4 @@
-### 1. Maven dependency
+## 1. Maven dependency
 
 TODO publish the release on maven central
 
@@ -21,7 +21,7 @@ You typically create these at boot time of your application and reuse
 the same objects for all requests.  You can put these objects in 
 static member fields.
 
-Create the __memory__ configuration and obtain the main API service interfaces:
+#### Memory configuration
 The memory configuration is ideal for writing tests.
 
 ```java
@@ -30,9 +30,19 @@ WorkflowEngine workflowEngine = configuration.getWorkflowEngine();
 TaskService taskService = configuration.getTaskService();
 ```
 
-Create the mongo configuration and obtain the main API service interfaces:
-The mongo configuration will store worklfows and workflow instance in 
+#### Mongo configuration
+This configuration will store worklfows and workflow instance in 
 the mongo database.
+
+```java
+Configuration configuration = new MongoConfiguration();
+WorkflowEngine workflowEngine = configuration.getWorkflowEngine();
+TaskService taskService = configuration.getTaskService();
+```
+
+#### Mongo-memory configuration
+This mongo configuration will keep workflows in memory, but store 
+the workflow instance in the mongo database.
 
 ```java
 Configuration configuration = new MongoConfiguration();
@@ -65,9 +75,11 @@ String workflowId = workflowEngine
   .getWorkflowId();
 ```
 
+For more information on how to build workflows, see __[[Building workflows]]__
+
 The strategy of when to deploy workflows depends on the type of workflow 
 engine configuration.  For an overview of the different strategies, 
-see [[Workflow engine types]]
+see __[[Workflow engine types]]__
 
 ### 4. Starting a workflow instance
 
