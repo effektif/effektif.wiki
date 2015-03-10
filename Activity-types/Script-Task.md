@@ -8,7 +8,7 @@ script | text | Script source code.
 
 ### Java API
 
-`com.effektif.workflow.api.activities.ScriptTask`
+[`com.effektif.workflow.api.activities.ScriptTask`](http://effektif.github.io/javadoc/com/effektif/workflow/api/activities/ScriptTask.html)
 
 ### JSON
 

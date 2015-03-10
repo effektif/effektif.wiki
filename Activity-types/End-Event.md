@@ -6,7 +6,7 @@ A process may have zero or more start events.
 
 ### Java API
 
-`com.effektif.workflow.api.activities.EndEvent`
+[`com.effektif.workflow.api.activities.EndEvent`](http://effektif.github.io/javadoc/com/effektif/workflow/api/activities/EndEvent.html)
 
 ### JSON
 

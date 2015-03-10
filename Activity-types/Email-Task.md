@@ -22,7 +22,7 @@ attachments | list of File | Email attachments.
 
 ### Java API
 
-`com.effektif.workflow.api.activities.EmailTask`
+[`com.effektif.workflow.api.activities.EmailTask`](http://effektif.github.io/javadoc/com/effektif/workflow/api/activities/EmailTask.html)
 
 ### JSON
 

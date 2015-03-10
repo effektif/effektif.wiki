@@ -23,3 +23,8 @@ Attribute | Type | Description
 id | text | Unique ID, corresponding to the BPMN ID
 name | text | Task name as used in the process model
 description | text | Explanation of the task, corresponding to BPMN ‘documentation’
+
+### Java API
+
+[`com.effektif.workflow.api.activities`](http://effektif.github.io/javadoc/com/effektif/workflow/api/activities/package-summary.html)
+

@@ -4,7 +4,7 @@ An exclusive gateway is used to fork and join sequence flows for conditionally e
 
 ### Java API
 
-`com.effektif.workflow.api.activities.ExclusiveGateway`
+[`com.effektif.workflow.api.activities.ExclusiveGateway`](http://effektif.github.io/javadoc/com/effektif/workflow/api/activities/ExclusiveGateway.html)
 
 ### JSON
 

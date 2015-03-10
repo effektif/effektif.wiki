@@ -17,7 +17,7 @@ task name | text | Used to generate the display name of each workflow, also used
 
 ### Java API
 
-`com.effektif.workflow.api.activities.UserTask`
+[`com.effektif.workflow.api.activities.UserTask`](http://effektif.github.io/javadoc/com/effektif/workflow/api/activities/UserTask.html)
 
 ### JSON
 
