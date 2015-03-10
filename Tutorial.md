@@ -20,7 +20,7 @@ Add the following Maven configuration file, to specify the Effektif dependency.
 
 This tutorial starts with a simple workflow for a software release that consists of three tasks, performed one after the other.
 
-![Workflow model](../files/README-diagram.png?raw=true)
+![Workflow model](../master/files/README-diagram.png?raw=true)
 
 In Effektif, you can define a workflow using either BPMN XML or using the Java API. Start with the Java API to keep things simple.
 
