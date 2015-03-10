@@ -1,6 +1,6 @@
 ## Getting started
 * [[Tutorial]]
-* [[Maven dependency and API overview]]
+* [[Maven dependency and API cheatsheet]]
 
 ## Help
 

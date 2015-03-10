@@ -4,19 +4,6 @@ start coding workflows in Java with your favorite IDE.
 The first step is to get the in-memory engine running. At the end of this 
 section we'll provide pointers to working with MongoDB.  
 
-### 1. Maven dependency
-
-Declare this dependency in your pom.xml to get started:
-
-TODO publish the release on maven central
-
-```xml
-<dependency> 
-  <groupId>com.effektif</groupId>
-  <artifactId>effektif-effektif-workflow-impl</artifactId>
-  <version>3.0.0-alpha1-SNAPSHOT</version>
-</dependency>
-```
 
 ### 2. Copy the example into a class
 
