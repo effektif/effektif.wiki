@@ -1,7 +1,7 @@
 This tutorial introduces the Effektif workflow engine from scratch, 
 with example code and explanations along the way.
 If you already know how to use a workflow engine and want to dive straight in, 
-then start with the [[Maven dependency and API overview]] instead.
+then start with the [[Maven dependency and API cheatsheet]] instead.
 
 The code for this tutorial is based on the command-line Java application in `effektif-examples/cli/`.
 
