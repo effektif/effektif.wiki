@@ -42,7 +42,7 @@ This tutorial starts with a simple workflow for a software release that consists
 
 In Effektif, you can define a workflow using either BPMN XML or using the Java API. Start with the Java API to keep things simple.
 
-Add the following Java class to define the workflow.
+Add a Java class to define the workflow:
 
 ```java
 // /src/main/java/SoftwareRelease.java
@@ -63,6 +63,8 @@ public class SoftwareRelease {
       .bodyText("Enjoy!"));
 }
 ```
+
+> See: [[Building workflows]] which describes other ways to define workflows.
 
 Compile the project to check that the dependencies are working:
 
