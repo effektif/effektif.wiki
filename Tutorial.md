@@ -73,11 +73,35 @@ Now you are ready to deploy this workflow in a running workflow engine.
 
 ## Starting the workflow engine and deploying the workflow
 
-main class…
+After defining a workflow, the next step is to deploy it in the process engine. To do this, you have to create a workflow engine configuration, and use that to start a workflow engine. Add the following main class:
+
+```java
+// /src/main/java/Application.java
+
+import com.effektif.workflow.api.Configuration;
+import com.effektif.workflow.api.WorkflowEngine;
+import com.effektif.workflow.api.model.Deployment;
+import com.effektif.workflow.impl.memory.MemoryConfiguration;
+
+public class Application {
+  public static void main(String... arguments) {
+    Configuration configuration = new MemoryConfiguration();
+    WorkflowEngine engine = configuration.getWorkflowEngine();
+    Deployment deployment = engine.deployWorkflow(SoftwareRelease.workflow).checkNoErrorsAndNoWarnings();
+    System.out.println("Deployed workflow " + deployment.getWorkflowId());
+  }
+}
+```
+
+Now run the class to see the workflow engine deploy the workflow. The output will be something like this:
+
+    15:23:45.069 [main] DEBUG c.e.workflow.api.WorkflowEngine - Deploying workflow
+    Deployed workflow ebe87195-ba0b-492b-a744-24d020855543
+
 
 > Note: alternatively, you could put this code in a unit test, or use an action-based MVC web application framework and put the code in an action method.
 
-memory configuration
+This code uses a `MemoryConfiguration` for the workflow engine, so when you deploy the workflow it is only stored in memory. This is useful for testing, and simple examples like this one.
 
 > Note: other configuration options…
 
