@@ -93,17 +93,22 @@ public class Application {
 }
 ```
 
-Now run the class to see the workflow engine deploy the workflow. The output will be something like this:
+Now you can run the class to see the workflow engine deploy the workflow:
+
+    mvn exec:java -Dexec.mainClass="Application"
+
+The output will be something like this:
 
     15:23:45.069 [main] DEBUG c.e.workflow.api.WorkflowEngine - Deploying workflow
     Deployed workflow ebe87195-ba0b-492b-a744-24d020855543
-
 
 > Note: alternatively, you could put this code in a unit test, or use an action-based MVC web application framework and put the code in an action method.
 
 This code uses a `MemoryConfiguration` for the workflow engine, so when you deploy the workflow it is only stored in memory. This is useful for testing, and simple examples like this one.
 
-> Note: other configuration options…
+> See: [[Workflow engine types]] for a description of alternative configurations.
+
+Now we have a workflow engine and a deployed workflow. This isn’t very interesting yet, so we need a way to interact with the workflow.
 
 
 ## Querying the workflow engine
