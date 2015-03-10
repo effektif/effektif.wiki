@@ -1,13 +1,10 @@
-## Project overview
-
-* [[Getting started]]
-* [[Road map]]
-* [[Team]]
+## Getting started
+* [[Tutorial]]
+* [[Maven dependency and API overview]]
 
 ## Help
 
-* Using Effektif - [Stack Overflow questions tagged ‘effektif’](http://stackoverflow.com/questions/tagged/effektif)
-* Developer chat room - TBA
+* Developer chat room - https://gitter.im/effektif/effektif
 
 ## User guide
 
@@ -25,3 +22,8 @@
 ## Developer guide
 
 * [[Contributing]]
+
+## Project overview
+
+* [[Team]]
+* [[Road map]]
