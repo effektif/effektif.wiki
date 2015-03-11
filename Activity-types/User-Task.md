@@ -25,6 +25,7 @@ task name | text | Used to generate the display name of each workflow, also used
 {
   "type" : "userTask",
   "id" : "smokeTest",
+  "name" : "Smoke test",
   "candidateIds" : [ {
     "value" : "dev"
   } ],
@@ -66,7 +67,7 @@ task name | text | Used to generate the display name of each workflow, also used
 ### BPMN XML
 
 ```xml
-<userTask id="approveRequest" name="Approve vacation request">
+<userTask id="smokeTest" name="Smoke test">
   <extensionElements>
     <effektif:assignee userId="42"/>
     <effektif:candidate userId="42"/>

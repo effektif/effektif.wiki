@@ -19,7 +19,5 @@ An exclusive gateway is used to fork and join sequence flows for conditionally e
 ### BPMN XML
 
 ```xml
-<exclusiveGateway id="fork" gatewayDirection="Diverging"/>
-
-<exclusiveGateway id="fork" gatewayDirection="Converging"/>
+<exclusiveGateway id="fork"/>
 ```

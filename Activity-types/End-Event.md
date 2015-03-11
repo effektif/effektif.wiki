@@ -20,5 +20,5 @@ A process may have zero or more start events.
 ### BPMN XML
 
 ```xml
-<endEvent id="theEnd"/>
+<endEvent id="releaseComplete"/>
 ```

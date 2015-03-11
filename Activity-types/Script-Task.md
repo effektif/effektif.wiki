@@ -29,5 +29,11 @@ script | text | Script source code.
 ### BPMN XML
 
 ```xml
-<scriptTask id="checkAllowance"/>
+<scriptTask id="postToTeamChat">
+  <extensionElements>
+	<effektif:language value="javascript"/>
+	<effektif:mapping scriptVariable="Version" workflowVariable="version"/>
+	<effektif:script><![CDATA[console.log('TODO');]]></effektif:script>
+  </extensionElements>
+</scriptTask>
 ```

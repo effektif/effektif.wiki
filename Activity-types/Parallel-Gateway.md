@@ -18,7 +18,5 @@ A parallel gateway is used to fork and join sequence flows for executing tasks i
 ### BPMN XML
 
 ```xml
-<parallelGateway id="fork" gatewayDirection="Diverging"/>
-
-<parallelGateway id="fork" gatewayDirection="Converging"/>
+<parallelGateway id="fork"/>
 ```

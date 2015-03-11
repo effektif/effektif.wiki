@@ -16,5 +16,5 @@ A Java service task is a [[service task]] that invokes a Java method.
 ### BPMN XML
 
 ```xml
-<serviceTask id="publishReleaseNotes" effektif:type="java">
+<serviceTask id="profilePerformance" effektif:type="java"/>
 ```

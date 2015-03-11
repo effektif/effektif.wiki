@@ -16,5 +16,5 @@ An HTTP service task is a [[service task]] that consists of an HTTP interface.
 ### BPMN XML
 
 ```xml
-<serviceTask id="publishReleaseNotes" effektif:type="http">
+<serviceTask id="publishReleaseNotes" effektif:type="http"/>
 ```

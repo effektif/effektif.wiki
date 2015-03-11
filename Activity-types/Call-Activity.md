@@ -23,5 +23,5 @@ sub-workflow source | BPMN ID | The sub-workflow’s external ID.
 ### BPMN XML
 
 ```xml
-<callActivity id="investigateRequest"/>
+<callActivity id="runTests"/>
 ```
