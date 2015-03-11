@@ -3,7 +3,10 @@ with example code and explanations along the way.
 If you already know how to use a workflow engine and want to dive straight in, 
 then start with the [[Maven dependency and API cheatsheet]] instead.
 
-The code for this tutorial is based on the command-line Java application in `effektif-examples/cli/`.
+This tutorial is based on 
+[`effektif-examples/cli/`](https://github.com/effektif/effektif/tree/master/effektif-examples/cli)
+and the complete source code is available in
+[`effektif-examples/tutorial/`](https://github.com/effektif/effektif/tree/master/effektif-examples/tutorial).
 
 
 ## Setting up the project
