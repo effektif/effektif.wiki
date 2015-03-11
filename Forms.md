@@ -132,7 +132,7 @@ Specify a form in JSON:
 ## BPMN XML
 
 ```xml
-m>
+<e:form>
    <e:description>Provide release information.</e:description>
    <e:field id="v" name="Version" type="text" readonly="true"/>
    <e:field id="d" name="Release date" type="date" required="true"/>
