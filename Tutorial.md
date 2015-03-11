@@ -417,8 +417,9 @@ public class Application {
   }
 
   private static void startWorkflow(String commandLine) {
-    String workflowId = commandLine.substring("start".length()).trim();
-    for (Workflow workflow : engine.findWorkflows(new WorkflowQuery().workflowSource(workflowId))) {
+    String sourceWorkflowId = commandLine.substring("start".length()).trim();
+    List<Workflow> workflows = engine.findWorkflows(new WorkflowQuery().workflowSource(sourceWorkflowId));
+    for (Workflow workflow : workflows) {
       final TriggerInstance trigger = new TriggerInstance().workflowId(workflow.getId());
       engine.start(trigger);
       System.out.println("Started workflow " + workflow.getName());
