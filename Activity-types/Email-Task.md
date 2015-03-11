@@ -24,6 +24,16 @@ attachments | list of File | Email attachments.
 
 [`com.effektif.workflow.api.activities.EmailTask`](http://effektif.github.io/javadoc/com/effektif/workflow/api/activities/EmailTask.html)
 
+```java
+EmailTask activity = new EmailTask()
+  .bcc("archive@example.org")
+  .bodyText("A new version has been deployed on production.")
+  .cc("dev@example.org")
+  .fromEmailAddress(new Binding<String>().value("effektif@example.org"))
+  .subject("New release")
+  .to("releases@example.org").toGroupId("releases");
+```
+
 ### JSON
 
 ```json

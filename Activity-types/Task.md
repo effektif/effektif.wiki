@@ -7,6 +7,10 @@ This is used while developing process models as a placeholder for another activi
 
 [`com.effektif.workflow.api.activities.NoneTask`](http://effektif.github.io/javadoc/com/effektif/workflow/api/activities/NoneTask.html)
 
+```java
+NoneTask activity = new NoneTask("verifyRequirements");
+```
+
 ### JSON
 
 ```json

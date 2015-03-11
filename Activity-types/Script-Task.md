@@ -10,6 +10,14 @@ script | text | Script source code.
 
 [`com.effektif.workflow.api.activities.ScriptTask`](http://effektif.github.io/javadoc/com/effektif/workflow/api/activities/ScriptTask.html)
 
+```java
+ScriptTask activity = new ScriptTask("postToTeamChat")
+  .script(new Script()
+    .language("javascript")
+    .script("console.log('TODO');")
+    .mapping("Version", "version"));
+```
+
 ### JSON
 
 ```json

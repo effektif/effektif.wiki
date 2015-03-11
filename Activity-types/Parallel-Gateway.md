@@ -6,6 +6,10 @@ A parallel gateway is used to fork and join sequence flows for executing tasks i
 
 [`com.effektif.workflow.api.activities.ParallelGateway`](http://effektif.github.io/javadoc/com/effektif/workflow/api/activities/ParallelGateway.html)
 
+```java
+ParallelGateway activity = new ParallelGateway("fork");
+```
+
 ### JSON
 
 ```json

@@ -4,6 +4,10 @@ A receive task waits until a message is received.
 
 [`com.effektif.workflow.api.activities.ReceiveTask`](http://effektif.github.io/javadoc/com/effektif/workflow/api/activities/ReceiveTask.html)
 
+```java
+ReceiveTask activity = new ReceiveTask("buildComplete");
+```
+
 ### JSON
 
 ```json

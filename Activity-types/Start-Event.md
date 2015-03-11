@@ -7,6 +7,10 @@ A process may have zero or more start events.
 
 [`com.effektif.workflow.api.activities.StartEvent`](http://effektif.github.io/javadoc/com/effektif/workflow/api/activities/StartEvent.html)
 
+```java
+StartEvent activity = new StartEvent("codeComplete");
+```
+
 ### JSON
 
 ```json

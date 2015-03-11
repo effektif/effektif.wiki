@@ -9,6 +9,12 @@ sub-workflow source | BPMN ID | The sub-workflow’s external ID.
 
 [`com.effektif.workflow.api.activities.Call`](http://effektif.github.io/javadoc/com/effektif/workflow/api/activities/Call.html)
 
+```java
+Call activity = new Call("runTests")
+  .subWorkflowName("Run tests")
+  .subWorkflowId("releaseTests1");
+```
+
 ### JSON
 
 ```json
