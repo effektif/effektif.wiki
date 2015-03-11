@@ -207,12 +207,10 @@ Add add the implementation method:
 
 ```java
 private static void startWorkflow(String commandLine) {
-  String workflowId = commandLine.substring("start".length()).trim();
-  for (Workflow workflow : engine.findWorkflows(new WorkflowQuery().workflowSource(workflowId))) {
-    final TriggerInstance trigger = new TriggerInstance().workflowId(workflow.getId());
-    engine.start(trigger);
-    System.out.println("Started workflow " + workflow.getName());
-  }
+  String sourceWorkflowId = commandLine.substring("start".length()).trim();
+  final TriggerInstance trigger = new TriggerInstance().sourceWorkflowId(sourceWorkflowId);
+  engine.start(trigger);
+  System.out.println("Started workflow " + sourceWorkflowId);
 }
 ```
 
@@ -302,6 +300,7 @@ To see the next tasks, you need to be able mark the first task as _complete_.
 To complete this section of the tutorial, then, 
 add one last command to your application.
 
+
 ## Completing tasks
 
 The final step in this section is to add a `complete` command 
@@ -320,8 +319,7 @@ Then add the `completeTask` method:
 private static void completeTask(String commandLine) {
   String taskId = commandLine.substring("complete".length()).trim();
   Task task = taskService.completeTask(taskId);
-  System.out.println(String.format("Completed task %s: %s (%s)",
-    task.getId(), task.getName(), task.getSourceWorkflowId()));
+  System.out.println("Completed task " + task.getId());
 }
 ```
 
@@ -393,8 +391,7 @@ public class Application {
   private static void completeTask(String commandLine) {
     String taskId = commandLine.substring("complete".length()).trim();
     Task task = taskService.completeTask(taskId);
-    System.out.println(String.format("Completed task %s: %s (%s)",
-      task.getId(), task.getName(), task.getSourceWorkflowId()));
+    System.out.println("Completed task " + task.getId());
   }
 
   private static void listOpenTasks() {
@@ -418,12 +415,9 @@ public class Application {
 
   private static void startWorkflow(String commandLine) {
     String sourceWorkflowId = commandLine.substring("start".length()).trim();
-    List<Workflow> workflows = engine.findWorkflows(new WorkflowQuery().workflowSource(sourceWorkflowId));
-    for (Workflow workflow : workflows) {
-      final TriggerInstance trigger = new TriggerInstance().workflowId(workflow.getId());
-      engine.start(trigger);
-      System.out.println("Started workflow " + workflow.getName());
-    }
+    final TriggerInstance trigger = new TriggerInstance().sourceWorkflowId(sourceWorkflowId);
+    engine.start(trigger);
+    System.out.println("Started workflow " + sourceWorkflowId);
   }
 }
 ```
