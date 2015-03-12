@@ -8,13 +8,16 @@
 
 ## User guide
 
-* [[Configuration]]
-* [[Building workflows]]
-* [[Deploying workflows]]
+The user guide is for developers who use the Effektif workflow engine to build workflow applications.
+
 * [[Activity types]]
+* [[Building workflows]]
+* [[Configuration]]
+* [[Deploying workflows]]
 * [[Data types]]
 * [[Expressions]]
 * [[Forms]]
+* [[REST API]]
 * [[Tasks and cases]]
 * [[Multi-instance tasks]]
 * [[Advanced features]]
