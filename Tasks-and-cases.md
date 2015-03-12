@@ -36,30 +36,3 @@ In Effektif, you can optionally wrap a workflow execution’s tasks in a case. C
 
 [`com.effektif.workflow.api.task.Case`](http://effektif.github.io/javadoc/com/effektif/workflow/api/task/Case.html)
 
-# Test
-
-[[_TOC_]]
-
-```html:github:gollum/gollum/master/test/file_view/1_file.txt```
-
-\\\(2^2\\\)
-
-
-$$2^2$$
-\\\[2^2\\\]
-
-
-{{{{{{ blue-modern
-  alice->bob: Test
-  bob->alice: Test response
-}}}}}}
-
-
-@startuml
-Alice -> Bob: Authentication Request
-Bob --> Alice: Authentication Response
-
-Alice -> Bob: Another authentication Request
-Alice <-- Bob: another authentication Response
-@enduml
-
