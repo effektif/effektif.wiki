@@ -28,32 +28,76 @@ To use a configuration:
 
 You can use your own preferred mechanism to externalise configuration values instead of hard-coding them, such as reading environment variables and using a properties file to specify defaults.
 
-# Configuring MongoDB
 
-`MongoConfiguration` connects to a MongoDB database:
+This page lists the different workflow engine configurations and explain 
+the strategies how how to deploy and update workflows. 
+
+# Mongo-memory configuration
+
+```java
+Configuration configuration = new MongoMemoryConfiguration()
+  .server("db1.example.com")
+  .server("db2.example.com")
+  .databaseName("databasename")
+  .authentication("username", "password", "database");
+  
+// deploy your workflows when your app boots up
+```
+
+This is an interesting type for embedded usage.
+The workflows are stored in memory and and workflow instances are stored in the database. 
+You can maintain your workflows defined in your Java code and deploy 
+from there into memory.
+
+When using `MongoMemoryConfiguration` you have to deploy your workflows each time 
+on startup of your application as indicated in the code comment.
+
+Using this configuration, you have to ensure that each deployed workflow 
+contains an ID.
+
+# Mongo configuration
 
 ```java
 Configuration configuration = new MongoConfiguration()
-  .server("db1.example.com") // by default it's localhost, 27017
-  .server("db2.example.com") 
-  .authentication("username", "password", "database")
-  .databaseName("databasename");
+  .server("db1.example.com")
+  .server("db2.example.com")
+  .databaseName("databasename")
+  .authentication("username", "password", "database");
 ```
 
-`MongoConfiguration` stores workflows and workflow instances
-in the MongoDB database.
+This engine stores both the workflows and the workflow instances 
+in the database.
 
-Effektif also has more interesting configurations,
-such as `MongoMemoryConfiguration`,
-which keeps the workflows in memory 
-and stores the workflow instances in the database.
-You can use this to maintain your workflows in your Java code source. 
+The MongoDB workflow engine is stateless, which means you can 
+run multiple workflow engines in a cluster at the same time on 
+the same MongoDB database.  Executable workflows are cached in memory 
+and only reloaded from the database after restarting a workflow engine
+or after the workflow cache evicted them.   
 
-See [[Workflow engine types]] 
-for more information about workflow engine types 
-and their workflow deployment strategies.
+# Test configuration
+
+```java
+Configuration configuration = new TestConfiguration();
+```
+
+The test configuration is based on the in-memory configuration
+and ensures that all asynchronous work is performed synchronously.
+This way, tests can rely on work being done without dealing 
+with concurrency. 
+
+# In-memory configuration
+
+```java
+Configuration configuration = new MemoryConfiguration();
+```
+
+The in-memory configuration uses maps as storage.
+No serialisation or deserialisation is performed. 
+
 
 # Configuring outgoing email server
+
+For example, to send outgoing mail via the GMail SMTP server:
 
 ```java
 Configuration configuration = new MemoryConfiguration();
@@ -65,3 +109,4 @@ configuration.get(EmailServiceImpl.class)
   .connectionTimeoutSeconds(34523523l)
   .authenticate("youraccount@gmail.com", "***");
 ```
+

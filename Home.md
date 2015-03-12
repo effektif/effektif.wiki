@@ -9,9 +9,8 @@
 ## User guide
 
 * [[Configuration]]
-* [[Workflow engine types]]
 * [[Building workflows]]
-* [[Deploying and versioning workflows]]
+* [[Deploying workflows]]
 * [[Activity types]]
 * [[Data types]]
 * [[Expressions]]
