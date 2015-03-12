@@ -2,18 +2,64 @@ Workflows can be created in three different ways:
 
 1. **Programatically** - included in this open source project, see elsewhere in this documentation.
 2. **Importing BPMN** - included in this open source project, see elsewhere in this documentation.
-3. **The Effektif online workflow builder** - (Coming soon) This requires a free online Effektif developer account.
+3. **The Effektif online workflow builder** - This requires a free online Effektif developer account.  (Coming soon) At the moment, it's not yet possible to export the workflows you create online.
 
-To use the Effektif online workflow builder, register a free developer account here (TODO).
+## Workflow basics
 
-## Basic workflow execution
+A workflow is composed of activities and transitions.
 
-A workflow is composed of mostly activities (aka nodes, boxes) and transitions (aka edges, arrows).
-Use transitions to specify sequence flow.  This means that the destination activity is started 
-when the source activity is completed.
+Activities are performed in the order specified by the transitions.
+When a workflow instance starts, all start activities are started.
+A start activity is any activity without an incoming transition.
 
-All activities without incoming transitions will be started then the workflow starts.
+For example this workflow 
 
-The workflow ends when all activities with no outgoing transition are complete.
+![Email Task](images/sequential.workflow.png)
 
-See also: [[Activity types]].
+will perform the activities sequential. And the next workflow
+
+![Email Task](images/sequential.workflow.png)
+
+will start all three activities when the workflow instance starts. 
+
+Just like in BPMN, an activity will take all its outgoing transitions when it 
+completes like this:
+
+![Email Task](images/parallel.outgoing.transitions.png)
+
+A [[Activity types/Parallel Gateway]] can be used to merge multiple concurrent paths of execution.
+
+The workflow ends when no more work has to be done.
+
+## Building workflows in Java
+
+```java
+Workflow workflow = new Workflow()
+  .sourceWorkflowId("Release")
+  .activity("Move open issues", new UserTask()
+    .assigneeId("johndoe")
+    .transitionToNext())
+  .activity("Check continuous integration", new UserTask()
+    .transitionToNext())
+  .activity("Notify community", new EmailTask()
+    .to("releases@example.com")
+    .subject("New version released")
+    .bodyText("Enjoy!"));
+```
+
+Next, 
+* Check out the **[[Activity types]]** to learn about the activities you can 
+configure in your workflow.
+* See how to [deploy and version your workflow|Deploying and versioning workflows].
+
+## Parsing a BPMN workflow
+
+TODO
+
+Next, [deploy and version your workflow|Deploying and versioning workflows].
+
+## Parsing a JSON workflow
+
+TODO
+
+Next, [deploy and version your workflow|Deploying and versioning workflows].
