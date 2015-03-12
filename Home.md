@@ -8,17 +8,17 @@
 
 ## User guide
 
+* [[Configuration]]
+* [[Workflow engine types]]
 * [[Building workflows]]
+* [[Deploying and versioning workflows]]
 * [[Activity types]]
 * [[Data types]]
 * [[Expressions]]
 * [[Forms]]
-* [[Versioning]]
 * [[Tasks and cases]]
 * [[Multi-instance tasks]]
-* [[Runtime configuration]]
 * [[Advanced features]]
-* [[Workflow engine types]]
 
 ## Developer guide
 
