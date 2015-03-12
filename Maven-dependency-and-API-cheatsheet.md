@@ -12,14 +12,14 @@ Declare this dependency in your pom.xml to get started:
 </dependency>
 ```
 
-If you only need the in memory workflow engine, a dependency on artifactId `effektif-workflow-impl` is sufficient.
+If you only need the in-memory workflow engine, a dependency on the `effektif-workflow-impl` artifact is sufficient.
 
-### 2. Configure the workflow engine
+### 2. Configuring the workflow engine
 
 The configuration and services are thread-safe, global objects. 
-You typically create these at boot time of your application and reuse 
-the same objects for all requests.  You can put these objects in 
-static member fields.
+You typically create these at application boot time 
+and reuse the same objects for all requests.
+You can put these objects in static member fields.
 
 ```java
 Configuration configuration = new MemoryConfiguration();
@@ -27,9 +27,9 @@ WorkflowEngine workflowEngine = configuration.getWorkflowEngine();
 TaskService taskService = configuration.getTaskService();
 ```
 
-The __memory configuration__ used above is ideal for writing tests.
+`MemoryConfiguration` - used above - is ideal for writing tests.
 
-The __ mongo configuration__ will connect to a MongoDB 
+`MongoConfiguration` connects to a MongoDB database:
 
 ```java
 Configuration configuration = new MongoConfiguration()
@@ -39,21 +39,23 @@ Configuration configuration = new MongoConfiguration()
   .databaseName("databasename");
 ```
 
-The mongo configuration above stores workflows and workflow instances
-in the MongoDB.  
+`MongoConfiguration` stores workflows and workflow instances
+in the MongoDB database.
 
-Effektif also has more interesting configurations like the 
-`MongoMemoryConfiguration`: That one keeps the workflows in memory 
-and stores the workflow instances in the database.  This way 
-you can maintain your workflows in your Java code source. 
+Effektif also has more interesting configurations,
+such as `MongoMemoryConfiguration`,
+which keeps the workflows in memory 
+and stores the workflow instances in the database.
+You can use this to maintain your workflows in your Java code source. 
 
-For more information about workflow engine types and the related 
-strategies to deploy workflows, see __[[Workflow engine types]]__
+See [[Workflow engine types]] 
+for more information about workflow engine types 
+and their workflow deployment strategies.
 
-### 3. Deploy a workflow
+### 3. Deploying a workflow
 
-Before workflow instances can be started, the workflow has to be deployed 
-in the engine.
+Before workflow instances can be started, 
+you have to deploy the workflow in the engine.
 
 ```java
 Workflow workflow = new Workflow()
@@ -73,12 +75,13 @@ String workflowId = workflowEngine
   .getWorkflowId();
 ```
 
-For more information on what you can do in workflows and 
-how to build them, see __[[Building workflows]]__
+See [[Building workflows]] 
+for more information on what you can do in workflows and 
+how to build them.
 
-The strategy of when to deploy workflows depends on the type of workflow 
-engine configuration.  For an overview of the different strategies, 
-see __[[Workflow engine types]]__
+See [[Workflow engine types]] 
+for an overview of he workflow deployment strategies,
+which depend on the type of workflow engine configuration.
 
 ### 4. Starting a workflow instance
 
@@ -88,8 +91,8 @@ WorkflowInstance workflowInstance = workflowEngine
       .workflowId(workflowId));
 ```
 
-If there is no trigger defined in the workflow, here's how you 
-can set values for the variables when starting the workflow instance.
+If there is no trigger defined in the workflow, 
+here’s how you can set variables when starting the workflow instance:
 
 ```java
 WorkflowInstance workflowInstance = workflowEngine

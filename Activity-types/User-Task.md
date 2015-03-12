@@ -19,12 +19,31 @@ task name | text | Used to generate the display name of each workflow, also used
 
 [`com.effektif.workflow.api.activities.UserTask`](http://effektif.github.io/javadoc/com/effektif/workflow/api/activities/UserTask.html)
 
+```java
+Form form = new Form()
+  .description("Form description")
+  .field(new FormField()
+    .id("f1")
+    .name("The first field in the form")
+    .binding("v1"));
+UserTask activity = new UserTask("smokeTest")
+  .name("Smoke test")
+  .candidateGroupId("dev")
+  .form(form)
+  .duedate(RelativeTime.hours(1))
+  .reminder(RelativeTime.hours(2))
+  .reminderRepeat(RelativeTime.minutes(30))
+  .escalate(RelativeTime.hours(4))
+  .escalateTo(new Binding().value(new UserId("bofh")));
+```
+
 ### JSON
 
 ```json
 {
   "type" : "userTask",
   "id" : "smokeTest",
+  "name" : "Smoke test",
   "candidateIds" : [ {
     "value" : "dev"
   } ],
@@ -66,7 +85,7 @@ task name | text | Used to generate the display name of each workflow, also used
 ### BPMN XML
 
 ```xml
-<userTask id="approveRequest" name="Approve vacation request">
+<userTask id="smokeTest" name="Smoke test">
   <extensionElements>
     <effektif:assignee userId="42"/>
     <effektif:candidate userId="42"/>

@@ -4,6 +4,10 @@ An HTTP service task is a [[service task]] that consists of an HTTP interface.
 
 [`com.effektif.workflow.api.activities.HttpServiceTask`](http://effektif.github.io/javadoc/com/effektif/workflow/api/activities/HttpServiceTask.html)
 
+```java
+HttpServiceTask activity = new HttpServiceTask("publishReleaseNotes");
+```
+
 ### JSON
 
 ```json
@@ -16,5 +20,5 @@ An HTTP service task is a [[service task]] that consists of an HTTP interface.
 ### BPMN XML
 
 ```xml
-<serviceTask id="publishReleaseNotes" effektif:type="http">
+<serviceTask id="publishReleaseNotes" effektif:type="http"/>
 ```

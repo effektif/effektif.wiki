@@ -17,6 +17,10 @@ ends somewhere else in the scope.
 
 [`com.effektif.workflow.api.activities.ParallelGateway`](http://effektif.github.io/javadoc/com/effektif/workflow/api/activities/ParallelGateway.html)
 
+```java
+ParallelGateway activity = new ParallelGateway("fork");
+```
+
 ### JSON
 
 ```json
@@ -29,7 +33,5 @@ ends somewhere else in the scope.
 ### BPMN XML
 
 ```xml
-<parallelGateway id="fork" gatewayDirection="Diverging"/>
-
-<parallelGateway id="fork" gatewayDirection="Converging"/>
+<parallelGateway id="fork"/>
 ```
