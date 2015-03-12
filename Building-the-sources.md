@@ -4,6 +4,22 @@
 * Maven 3.2.3
 * MongoDB 2.6 (optional)
 
+## Running MongoDB
+
+The `effektif-mongo` tests require a running MongoDB database. First create an empty database directory:
+
+    mkdir -p $HOME/.effektif/databases/dev
+    echo setParameter=textSearchEnabled=true > $HOME/.effektif/databases/dev/mongodb.conf
+
+Then you can start MongoDB:
+
+    mongod --fork \
+      --dbpath ~/.effektif/databases/dev \
+      --config $HOME/.effektif/databases/dev/mongodb.conf \
+      --logpath ~/.effektif/databases/dev/mongodb.log
+
+## Building sources
+
 In the source code root directory, run the command:
 
     mvn clean install
