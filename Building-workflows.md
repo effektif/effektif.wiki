@@ -27,7 +27,7 @@ completes like this:
 
 ![Email Task](images/parallel.outgoing.transitions.png)
 
-A [[Activity-types/Parallel Gateway]] can be used to merge multiple concurrent paths of execution.
+A [[parallel gateway|Activity types/Parallel Gateway]] can be used to merge multiple concurrent paths of execution.
 
 The workflow ends when no more work has to be done.
 
