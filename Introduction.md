@@ -1,10 +1,15 @@
 ## Why do I need a workflow engine?
 
-**Wait states**:
-In essence, worfklows are state machines.  Workflows specify execution 
-flows that can include wait states.  Whenever a workflow execution is in 
-a wait state, it can be persisted and continued later without consuming 
-CPU or blocking threads in the meantime.
+**Events and reactive programming**:
+In business applications, there is often a high level flow that explains 
+the relation between events.  Eg after a user approves an invoice, the 
+invoice should be uploaded to a document management system. Once the 
+document management system sends an event that the pdf is ready, an email 
+should be sent.  A workflow allows you to express the high level execution 
+flow as a diagram.  Executing a workflow delivers much cleaner architecture 
+compared to all the webhooks and individually coded reactions.  During wait 
+states, when a workflow is waiting for an event, it can be persisted and
+ continued later without consuming CPU or blocking threads in the meantime.
 
 **Diagram**:
 Workflows are expressed in a flowchart-like diagram.  We use the most 
