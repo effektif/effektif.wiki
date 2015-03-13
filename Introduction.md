@@ -1,7 +1,7 @@
 ## Why do I need a workflow engine?
 
 **Wait states**:
-The foundation of a workflow engine is the ability to specify execution 
+In essence, worfklows are state machines.  Workflows specify execution 
 flows that can include wait states.  Whenever a workflow execution is in 
 a wait state, it can be persisted and continued later without consuming 
 CPU or blocking threads in the meantime.
@@ -56,7 +56,7 @@ also fits nice in document databases.
 
 Here's what a workflow could look like:
 
-![Example diagram](files/README-diagram.png?raw=true "Workflow diagram")
+![Example diagram](images/diagram.png?raw=true "Workflow diagram")
 
 Here's how you can create this workflow in Java:
 

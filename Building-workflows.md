@@ -18,7 +18,7 @@ For example this workflow
 
 will perform the activities sequential. And the next workflow
 
-![Email Task](images/sequential.workflow.png)
+![Email Task](images/parallel.workflow.png)
 
 will start all three activities when the workflow instance starts. 
 
@@ -27,7 +27,7 @@ completes like this:
 
 ![Email Task](images/parallel.outgoing.transitions.png)
 
-A [[Activity types/Parallel Gateway]] can be used to merge multiple concurrent paths of execution.
+A [[Activity-types/Parallel Gateway]] can be used to merge multiple concurrent paths of execution.
 
 The workflow ends when no more work has to be done.
 

@@ -95,7 +95,7 @@ The in-memory configuration uses maps as storage.
 No serialisation or deserialisation is performed. 
 
 
-# Configuring outgoing email server
+# Outgoing email server
 
 For example, to send outgoing mail via the GMail SMTP server:
 
