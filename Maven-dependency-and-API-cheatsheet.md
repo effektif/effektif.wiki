@@ -1,6 +1,9 @@
 ## 1. Maven dependency
 
-TODO publish the release on maven central
+*This release is going to be published on the Central Repository
+in one of the next days.  Till that time, you'll have to checkout 
+and build the sources yourself to get the libraries in your local 
+maven repository. See [[Building the sources]]*    
 
 Declare this dependency in your pom.xml to get started:
 
@@ -8,13 +11,13 @@ Declare this dependency in your pom.xml to get started:
 <dependency> 
   <groupId>com.effektif</groupId>
   <artifactId>effektif-mongo</artifactId>
-  <version>3.0.0-alpha1-SNAPSHOT</version>
+  <version>3.0.0-alpha1</version>
 </dependency>
 ```
 
 If you only need the in-memory workflow engine, a dependency on the `effektif-workflow-impl` artifact is sufficient.
 
-### 2. Configuring the workflow engine
+# 2. Configuring the workflow engine
 
 The configuration and services are thread-safe, global objects. 
 You typically create these at application boot time 
@@ -52,7 +55,7 @@ See [[Workflow engine types]]
 for more information about workflow engine types 
 and their workflow deployment strategies.
 
-### 3. Deploying a workflow
+# 3. Deploying a workflow
 
 Before workflow instances can be started, 
 you have to deploy the workflow in the engine.
@@ -83,7 +86,7 @@ See [[Workflow engine types]]
 for an overview of he workflow deployment strategies,
 which depend on the type of workflow engine configuration.
 
-### 4. Starting a workflow instance
+# 4. Starting a workflow instance
 
 ```java
 WorkflowInstance workflowInstance = workflowEngine
@@ -101,7 +104,7 @@ WorkflowInstance workflowInstance = workflowEngine
       .data("v1", "hello");
 ```
 
-### 5. Getting the task list
+# 5. Getting the task list
 
 ```java
 List<Task> tasks = taskService.findTasks(new TaskQuery()
@@ -109,7 +112,7 @@ List<Task> tasks = taskService.findTasks(new TaskQuery()
   .taskAssigneeId("johndoe"));
 ```
 
-### 6. Completing a task
+# 6. Completing a task
 
 ```java
 taskService.completeTask(task.getId());
