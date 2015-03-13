@@ -1,7 +1,6 @@
-## Phase 1
+# Phase 1
 
-* 16 March 2015
-* First alpha release
+* 3.0.0-alpha1 release on 16 March 2015
 * Source code availability
 * Initial documentation in the GitHub wiki
 
@@ -33,21 +32,24 @@ Included:
      - [x] engine level configured data types
      - [x] inline defined and configured data types
      - [x] default types, such as text, number, list, etc…
+     - [x] expressions with automatic, lazy reference loading
   - [x] data sources
      - [x] user-defined object types (without beans) 
 - [x] activity input/output parameters
   - [x] static value
   - [x] variable & expression binding 
 
-## Phase 2
+# Phase 2
 
 * First beta release
-* 1 July 2015
+* Target Q2 2015
+* Focus: Collect community feedback
 * Free online workflow builder tool
 * DataSource & activity adapters
-* Enhanced documentation
 
 ## Phase 3
 
-* 1 October 2015
-* GA release
+* First GA release
+* Target Q3 2015
+* Focus: Stability and finalizing APIs
+* Backwards compatibility of persistence and APIs
