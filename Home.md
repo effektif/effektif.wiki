@@ -3,6 +3,7 @@ most of the API's are stable, we some API's might still change*
 
 ## Getting started
 
+* [[Introduction]]
 * [[Tutorial]]
 * [[Maven dependency and API cheatsheet]]
 
