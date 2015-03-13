@@ -9,7 +9,8 @@ most of the API's are stable, we some API's might still change*
 
 ## Help
 
-* Developer chat room - https://gitter.im/effektif/effektif
+For now, the primary way to ask for help, comments or feedback is
+the Effektif chat room: [![Gitter](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/effektif/effektif?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge)
 
 ## User guide
 
