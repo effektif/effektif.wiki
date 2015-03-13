@@ -1,4 +1,8 @@
+*Effektif is ALPHA stage at the moment.  The architecture and 
+most of the API's are stable, we some API's might still change*   
+
 ## Getting started
+
 * [[Tutorial]]
 * [[Maven dependency and API cheatsheet]]
 
@@ -16,6 +20,7 @@ The user guide is for developers who use the Effektif workflow engine to build w
 * [[Deploying workflows]]
 * [[Data types]]
 * [[Expressions]]
+* [[Adapters]]
 * [[Forms]]
 * [[REST API]]
 * [[Tasks and cases]]
