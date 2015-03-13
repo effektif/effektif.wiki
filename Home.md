@@ -28,6 +28,10 @@ The user guide is for developers who use the Effektif workflow engine to build w
 * [[Multi-instance tasks]]
 * [[Advanced features]]
 
+See also:
+
+* [Javadoc API documentation](http://effektif.github.io/javadoc/) (summaries only)
+
 ## Developer guide
 
 * [[Contributing]]
