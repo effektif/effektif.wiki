@@ -31,6 +31,16 @@ A [[Parallel Gateway]] can be used to merge multiple concurrent paths of executi
 
 The workflow ends when no more work has to be done.
 
+## BPMN intro videos
+
+These short videos by Thomas Allweyer show the essence of parallel and exclusive gateways.
+[Parallel gateway video (23 secs)](https://www.youtube.com/watch?v=ukW8Grq290o)
+[Exclusive gateway video (38 secs)](https://www.youtube.com/watch?v=SazY-blzclM)
+
+**Other BPMN introductions**:
+http://www.omg.org/bpmn/Documents/Introduction_to_BPMN.pdf
+http://www.temida.si/~bojan/UNG-PIS-2013/Introduction%20to%20BPMN.pdf
+
 ## Building workflows in Java
 
 ```java
