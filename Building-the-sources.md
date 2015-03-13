@@ -6,7 +6,7 @@
 
 ## Running MongoDB
 
-The `effektif-mongo` tests require a running MongoDB database. First create an empty database directory:
+The `effektif-mongo` integration tests require a running MongoDB database. First create an empty database directory:
 
     mkdir -p $HOME/.effektif/databases/dev
 
