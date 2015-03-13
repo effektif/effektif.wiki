@@ -9,7 +9,6 @@
 The `effektif-mongo` tests require a running MongoDB database. First create an empty database directory:
 
     mkdir -p $HOME/.effektif/databases/dev
-    echo setParameter=textSearchEnabled=true > $HOME/.effektif/databases/dev/mongodb.conf
 
 Then you can start MongoDB:
 
