@@ -31,12 +31,13 @@ The user guide is for developers who use the Effektif workflow engine to build w
 
 See also:
 
-* [Javadoc API documentation](http://effektif.github.io/javadoc/) (summaries only)
+* [Javadoc API documentation](http://effektif.github.io/javadoc/)
 
 ## Developer guide
 
 * [[Contributing]]
 * [[Building the sources]]
+* [[Release guide]]
 
 ## Project overview
 
