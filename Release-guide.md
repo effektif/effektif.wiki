@@ -5,21 +5,23 @@ Branch names can optionally be used in the process of releasing and they should 
 #### Create a release branch
 
 ```
-git branch -d 3.0.0-alpha1
-git push origin 3.0.0-alpha1
+git branch -d 3.0.0-alphaX
+git push origin 3.0.0-alphaX
 ```
 
-#### Update the maven version number on the branch 
+#### Remove -SNAPSHOT from the version on the branch 
 
-mvn versions:set -DnewVersion=3.0.0-alpha1 -DgenerateBackupPoms=false
+```
+mvn versions:set -DnewVersion=3.0.0-alphaX -DgenerateBackupPoms=false
+```
 
 #### Create a release tag
 
 Mind the `v` prefix
 
 ```
-git branch -d v3.0.0-alpha1
-git push origin v3.0.0-alpha1
+git branch -d v3.0.0-alphaX
+git push origin v3.0.0-alphaX
 ```
 
 #### Publish the release on the central repository
@@ -28,6 +30,10 @@ This requires public GPG keys.  For now, only Tom has them set up.
 ```
 mvn -Prelease clean depoy
 ```
+
+http://central.sonatype.org/pages/working-with-pgp-signatures.html
+http://central.sonatype.org/pages/apache-maven.html
+
 
 #### Publish the release on github
 
@@ -38,6 +44,12 @@ https://github.com/effektif/effektif/releases
 #### Delete a release branch
 
 ```
-git branch -d 3.0.0-alpha1
-git push origin :3.0.0-alpha1
+git branch -d 3.0.0-alphaX
+git push origin :3.0.0-alphaX
+```
+
+#### Increase version on master 
+
+```
+mvn versions:set -DnewVersion=3.0.0-alphaY-SNAPSHOT -DgenerateBackupPoms=false
 ```
