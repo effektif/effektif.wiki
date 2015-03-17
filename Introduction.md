@@ -2,9 +2,9 @@
 
 **Events and reactive programming**:
 In business applications, there is often a high level flow that explains 
-the relation between events.  Eg after a user approves an invoice, the 
+the relation between events.  E.g. after a user approves an invoice, the 
 invoice should be uploaded to a document management system. Once the 
-document management system sends an event that the pdf is ready, an email 
+document management system sends an event that the PDF is ready, an email 
 should be sent.  A workflow allows you to express the high level execution 
 flow as a diagram.  Executing a workflow delivers much cleaner architecture 
 compared to all the webhooks and individually coded reactions.  During wait 
@@ -40,7 +40,7 @@ needs to save its state before each activity is executed.
 
 **Pluggable persistence**: 
 To start with, for our cloud hosted solution, we use MongoDB for horizontal scalability.
-Our engine is unique becaues it separates persistence from the core engine.
+Our engine is unique because it separates persistence from the core engine.
 Advanced users can even plug in their own persistence.
 
 **Simpler concepts**
