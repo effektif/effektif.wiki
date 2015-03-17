@@ -1,9 +1,9 @@
 ## What is an adapter
 
-*This feature is PRE-APLPHA.  The APIs can not yet be considered 
+*This feature is PRE-ALPHA.  The APIs can not yet be considered 
 stable by any means.*  
 
-An adapter is a server component or deamon that you write and 
+An adapter is a server component or daemon that you write and 
 host and that is connected to the workflow engine.
 
 An adapter contains the programming logic for  
