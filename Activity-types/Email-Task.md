@@ -6,19 +6,19 @@ A service task is an appropriate mapping because you can think of sending an ema
 
 Attribute | Type | Description
 ----------|------|-------------
-to addresses | list of text | Email addresses to send the email to.
-to users | list of User ID | Effektif users to send the email to.
-to groups | list of Group ID | Effektif organisation groups to send the email to.
-CC addresses | list of text | Email addresses to CC.
-CC users | list of User ID | Effektif users to CC.
-CC groups | list of Group ID | Effektif organisation groups to CC.
-BCC addresses | list of text | Email addresses to BCC.
-BCC users | list of User ID | Effektif users to BCC.
-BCC groups | list of Group ID | Effektif organisation groups to BCC.
-subject | text | Email subject line.
-text body | text | Email plain text body.
-HTML body | text | Email HTML body.
-attachments | list of File | Email attachments.
+to addresses | list of text bindings | Email addresses to send the email to.
+to users | list of User ID bindings | Effektif users to send the email to.
+to groups | list of Group ID bindings | Effektif organisation groups to send the email to.
+CC addresses | list of text bindings | Email addresses to CC.
+CC users | list of User ID bindings | Effektif users to CC.
+CC groups | list of Group ID bindings | Effektif organisation groups to CC.
+BCC addresses | list of text bindings | Email addresses to BCC.
+BCC users | list of User ID bindings | Effektif users to BCC.
+BCC groups | list of Group ID bindings | Effektif organisation groups to BCC.
+subject | text value | Email subject line.
+text body | text value | Email plain text body.
+HTML body | text value | Email HTML body.
+attachments | list of File bindings | Email attachments.
 
 ### Java API
 

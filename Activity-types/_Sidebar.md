@@ -2,16 +2,16 @@
 
 ----
 
-**[[User Task]]**
+**[[User Task]]**  
 **[[Script Task]]**  
 **[[Email Task]]**  
 **[[Call Activity]]**  
 **[[Embedded Subprocess]]**  
 **[[Adapter Activity]]**  
-**[[Receive Task]]**  
+**[[Receive Task]]**
 
 **[[Start Event]]**  
-**[[End Event]]**  
+**[[End Event]]**
 
 **[[Exclusive Gateway]]**  
-**[[Parallel Gateway]]**  
+**[[Parallel Gateway]]**

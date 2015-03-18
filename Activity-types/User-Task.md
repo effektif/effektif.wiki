@@ -4,16 +4,16 @@ A user task (also called a human task) is work performed by a person who partici
 
 Attribute | Type | Description
 ----------|------|-------------
-assignee | User ID | User who has been assigned to complete this task.
-candidate | User ID | User who is a candidate for being the assignee; can be used to allow users to pick tasks to work on.
-candidate group | Group ID | Organisation group (defined separately from the process) that contains candidates.
-form | Form | Collection of fields that a user can fill in; can be used for a user task’s user interface.
-due date | interval | Deadline for completing the task; can be used for sorting task lists.
-reminder | interval | When to send the assignee a reminder to complete the task; can be used for sending notifications.
-reminder repeat | interval | When to send repeated reminders; can be used for follow-up notifications.
-escalation | interval | When to escalate the task by assigning the task to another user.
-escalate to | User ID | User to assign the task to when escalating.
-task name | text | Used to generate the display name of each workflow, also used if the base activity type name is not specified
+assignee | User ID binding | User who has been assigned to complete this task.
+candidate | User ID binding | User who is a candidate for being the assignee; can be used to allow users to pick tasks to work on.
+candidate group | Group ID binding | Organisation group (defined separately from the process) that contains candidates.
+form | Form value | Collection of fields that a user can fill in; can be used for a user task’s user interface.
+due date | interval value | Deadline for completing the task; can be used for sorting task lists.
+reminder | interval value | When to send the assignee a reminder to complete the task; can be used for sending notifications.
+reminder repeat | interval value | When to send repeated reminders; can be used for follow-up notifications.
+escalation | interval value | When to escalate the task by assigning the task to another user.
+escalate to | User ID binding | User to assign the task to when escalating.
+task name | text value | Used to generate the display name of each workflow, also used if the base activity type name is not specified
 
 ### Java API
 

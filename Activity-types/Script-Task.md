@@ -4,7 +4,7 @@ A script task contains JavaScript code that will be executed by the process engi
 
 Attribute | Type | Description
 ----------|------|-------------
-script | text | Script source code.
+script | text value | Script source code.
 
 ### Java API
 
