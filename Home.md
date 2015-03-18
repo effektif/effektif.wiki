@@ -1,5 +1,5 @@
 *Effektif is ALPHA stage at the moment.  The architecture and 
-most of the API's are stable, we some API's might still change*   
+most of the API's are stable, some API's might still change*   
 
 ## Getting started
 
