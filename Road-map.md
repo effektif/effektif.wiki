@@ -47,9 +47,13 @@ Included:
 * Free online workflow builder tool
 * DataSource & activity adapters
 
-## Phase 3
+# Phase 3
 
 * First GA release
 * Target Q3 2015
 * Focus: Stability and finalizing APIs
 * Backwards compatibility of persistence and APIs
+
+# Phase 4
+
+* Add node.js support
