@@ -7,14 +7,16 @@ An activity is part of a workflow model that corresponds to a workflow task when
 * [[Embedded Subprocess]]
 * [[Adapter Activity]] *(pre-alpha)*
 * [[Receive Task]] *(pre-alpha)*
-
 * [[End Event]]
 * [[Start Event]]
-
 * [[Exclusive Gateway]]
 * [[Parallel Gateway]]
 
-Some attributes are common to all activity types
+### Attributes
+
+Each activity type has a number of attributes, with different types, that are mapped to both Java and JSON types. In the Java API, each attribute is either a simple value, or a [`Binding`](http://effektif.github.io/javadoc/com/effektif/workflow/api/workflow/Binding.html), which can either be a value or an [[expression|Expressions]].
+
+Some attributes are common to all activity types:
 
 Attribute | Type | Description
 ----------|------|-------------
