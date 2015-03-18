@@ -1,10 +1,5 @@
 ## 1. Maven dependency
 
-*This release is going to be published on the Central Repository
-in one of the next days.  Till that time, you'll have to checkout 
-and build the sources yourself to get the libraries in your local 
-maven repository. See [[Building the sources]]*    
-
 Declare this dependency in your pom.xml to get started:
 
 ```xml
