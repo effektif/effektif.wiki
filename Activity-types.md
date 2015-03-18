@@ -7,8 +7,14 @@ An activity is part of a workflow model that corresponds to a workflow task when
 * [[Embedded Subprocess]]
 * [[Adapter Activity]] *(pre-alpha)*
 * [[Receive Task]] *(pre-alpha)*
+
+Events:
+
 * [[End Event]]
 * [[Start Event]]
+
+Gateways:
+
 * [[Exclusive Gateway]]
 * [[Parallel Gateway]]
 
