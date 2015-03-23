@@ -270,7 +270,7 @@ Then add the `showTask` method itself:
 ```java
 private static void showTask(String commandLine) {
   String taskId = commandLine.substring("task".length()).trim();
-  Task task = taskService.findTaskById(taskId);
+  Task task = taskService.findTaskById(new TaskId(taskId));
   System.out.println(jsonService.objectToJsonStringPretty(task));
 }
 ```
