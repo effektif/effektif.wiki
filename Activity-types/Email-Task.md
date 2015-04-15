@@ -26,12 +26,24 @@ attachments | list of File bindings | Email attachments.
 
 ```java
 EmailTask activity = new EmailTask()
+  .id("sendEmail")
+  .name("Announce release")
+  .description("Announce the new software release.")
+  .from("effektif@example.org")
+  .to("releases@example.org")
+  .toExpression("v1.email")
+  .toUserId(userId(0))
+  .toGroupId(groupId(0))
+  .cc("Developers <dev@example.org>")
+  .ccUserId(userId(1))
+  .ccGroupId(groupId(1))
   .bcc("archive@example.org")
-  .bodyText("A new version has been deployed on production.")
-  .cc("dev@example.org")
-  .fromEmailAddress(new Binding<String>().value("effektif@example.org"))
+  .bccUserId(userId(2))
+  .bccGroupId(groupId(2))
   .subject("New release")
-  .to("releases@example.org").toGroupId("releases");
+  .bodyText("A new version has been deployed on production.")
+  .bodyHtml("<b>A new version has been deployed on production.</b>")
+  .attachment(new FileId(fileId()));
 ```
 
 ### JSON
@@ -44,37 +56,66 @@ EmailTask activity = new EmailTask()
   },
   "toEmailAddresses" : [ {
     "value" : "releases@example.org"
+  }, {
+    "expression" : "v1.email"
+  } ],
+  "toUserIds" : [ {
+    "value" : "alice"
   } ],
   "toGroupIds" : [ {
-    "value" : "releases"
+    "value" : "dev"
   } ],
   "ccEmailAddresses" : [ {
-    "value" : "dev@example.org"
+    "value" : "Developers <dev@example.org>"
+  } ],
+  "ccUserIds" : [ {
+    "value" : "ben"
+  } ],
+  "ccGroupIds" : [ {
+    "value" : "ops"
   } ],
   "bccEmailAddresses" : [ {
     "value" : "archive@example.org"
   } ],
+  "bccUserIds" : [ {
+    "value" : "charlie"
+  } ],
+  "bccGroupIds" : [ {
+    "value" : "testing"
+  } ],
   "subject" : "New release",
   "bodyText" : "A new version has been deployed on production.",
-  "attachments" : [ {
-    "value" : {
-      "id" : "releaseNotes"
-    }
-  } ]
+  "bodyHtml" : "<b>A new version has been deployed on production.</b>",
+  "attachmentFileIds" : [ {
+    "value" : "file-attachment"
+  } ],
+  "id" : "sendEmail",
+  "name" : "Announce release",
+  "description" : "Announce the new software release."
 }
 ```
 
 ### BPMN XML
 
 ```xml
-<serviceTask effektif:type="email">
+<serviceTask effektif:type="email" id="sendEmail" name="Announce release">
+  <documentation>Announce the new software release.</documentation>
   <extensionElements>
-	<effektif:subject value="New release"/>
-	<effektif:bodyText>A new version has been deployed on production.</effektif:bodyText>
-	<effektif:to value="releases@example.org"/>
-	<effektif:to groupId="releases"/>
-	<effektif:cc value="dev@example.org"/>
-	<effektif:bcc value="archive@example.org"/>
+	<effektif:fromEmailAddress value="effektif@example.org"/>
+	<effektif:toEmailAddress value="releases@example.org"/>
+	<effektif:toEmailAddress expression="v1.email"/>
+	<effektif:toUserId value="alice"/>
+	<effektif:toGroupId value="dev"/>
+	<effektif:ccEmailAddress value="Developers &lt;dev@example.org&gt;"/>
+	<effektif:ccUserId value="ben"/>
+	<effektif:ccGroupId value="ops"/>
+	<effektif:bccEmailAddress value="archive@example.org"/>
+	<effektif:bccUserId value="charlie"/>
+	<effektif:bccGroupId value="testing"/>
+	<effektif:subject>New release</e:subject>
+	<effektif:bodyText>A new version has been deployed on production.</e:bodyText>
+	<effektif:bodyHtml><![CDATA[<b>A new version has been deployed on production.</b>]]></e:bodyHtml>
+	<effektif:attachmentFileId value="file-attachment"/>
   </extensionElements>
 </serviceTask>
 ```

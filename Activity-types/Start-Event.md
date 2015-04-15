@@ -8,7 +8,10 @@ A process may have zero or more start events.
 [`com.effektif.workflow.api.activities.StartEvent`](http://effektif.github.io/javadoc/com/effektif/workflow/api/activities/StartEvent.html)
 
 ```java
-StartEvent activity = new StartEvent("codeComplete");
+StartEvent activity = new StartEvent();
+activity.setId("codeComplete");
+activity.setName("code complete");
+activity.setDescription("Starts the process when the code is ready to release.");
 ```
 
 ### JSON
@@ -16,12 +19,16 @@ StartEvent activity = new StartEvent("codeComplete");
 ```json
 {
   "type" : "startEvent",
-  "id" : "codeComplete"
+  "id" : "codeComplete",
+  "name" : "code complete",
+  "description" : "Starts the process when the code is ready to release."
 }
 ```
 
 ### BPMN XML
 
 ```xml
-<startEvent id="codeComplete"/>
+<startEvent id="codeComplete" name="code complete">
+  <documentation>Starts the process when the code is ready to release.</documentation>
+</startEvent>
 ```

@@ -9,7 +9,10 @@ A process may have zero or more start events.
 [`com.effektif.workflow.api.activities.EndEvent`](http://effektif.github.io/javadoc/com/effektif/workflow/api/activities/EndEvent.html)
 
 ```java
-EndEvent activity = new EndEvent("releaseComplete");
+EndEvent activity = new EndEvent();
+activity.setId("releaseComplete");
+activity.setName("software released");
+activity.setDescription("Ends the process when the release is complete.");
 ```
 
 ### JSON
@@ -17,12 +20,16 @@ EndEvent activity = new EndEvent("releaseComplete");
 ```json
 {
   "type" : "endEvent",
-  "id" : "releaseComplete"
+  "id" : "releaseComplete",
+  "name" : "software released",
+  "description" : "Ends the process when the release is complete."
 }
 ```
 
 ### BPMN XML
 
 ```xml
-<endEvent id="releaseComplete"/>
+<endEvent id="releaseComplete" name="software released">
+  <documentation>Ends the process when the release is complete.</documentation>
+</endEvent>
 ```

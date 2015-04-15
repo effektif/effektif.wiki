@@ -21,20 +21,21 @@ task name | text value | Used to generate the display name of each workflow, als
 
 ```java
 Form form = new Form()
-  .description("Form description")
-  .field(new FormField()
-    .id("f1")
-    .name("The first field in the form")
-    .binding("v1"));
-UserTask activity = new UserTask("smokeTest")
+  .description("Test results & comments")
+  .field(new FormField().id("f1").name("Test summary").bindingExpression("v1"));
+UserTask activity = new UserTask()
+  .id("smokeTest")
   .name("Smoke test")
-  .candidateGroupId("dev")
+  .description("Quick check to make sure it isn’t obviously broken.")
+  .taskName("Release version {{version}}")
+  .assigneeId(userId())
+  .candidateGroupId(groupId())
   .form(form)
   .duedate(RelativeTime.hours(1))
   .reminder(RelativeTime.hours(2))
   .reminderRepeat(RelativeTime.minutes(30))
   .escalate(RelativeTime.hours(4))
-  .escalateTo(new Binding().value(new UserId("bofh")));
+  .escalateTo(new Binding().value(new UserId(userId())));
 ```
 
 ### JSON
@@ -42,23 +43,22 @@ UserTask activity = new UserTask("smokeTest")
 ```json
 {
   "type" : "userTask",
-  "id" : "smokeTest",
-  "name" : "Smoke test",
-  "candidateIds" : [ {
+  "taskName" : "Release version {{version}}",
+  "assigneeId" : {
+    "value" : "alice"
+  },
+  "candidateGroupIds" : [ {
     "value" : "dev"
   } ],
   "form" : {
-    "description" : "Try to break stuff!",
-    "buttons" : [ "Pass", "Fail" ],
     "fields" : [ {
-      "key" : "tester",
-      "name" : "Tester",
-      "readOnly" : false,
-      "required" : false,
-      "type" : {
-        "id" : "text"
-      }
-    } ]
+      "binding" : {
+        "expression" : "v1"
+      },
+      "id" : "f1",
+      "name" : "Test summary"
+    } ],
+    "description" : "Test results & comments"
   },
   "duedate" : {
     "time" : 1,
@@ -77,8 +77,11 @@ UserTask activity = new UserTask("smokeTest")
     "unit" : "hours"
   },
   "escalateToId" : {
-    "value" : "bofh"
-  }
+    "value" : "alice"
+  },
+  "id" : "smokeTest",
+  "name" : "Smoke test",
+  "description" : "Quick check to make sure it isn’t obviously broken."
 }
 ```
 
@@ -86,11 +89,20 @@ UserTask activity = new UserTask("smokeTest")
 
 ```xml
 <userTask id="smokeTest" name="Smoke test">
+  <documentation>Quick check to make sure it isn’t obviously broken.</documentation>
   <extensionElements>
-    <effektif:assignee userId="42"/>
-    <effektif:candidate userId="42"/>
-    <effektif:candidate userId="43"/>
-    <effektif:candidate groupId="44"/>
+	<effektif:assigneeId value="alice"/>
+	<effektif:candidateGroupId value="dev"/>
+	<effektif:dueDate after="1 hours"/>
+	<effektif:reminder after="2 hours"/>
+	<effektif:reminderRepeat after="30 minutes"/>
+	<effektif:escalate after="4 hours"/>
+	<effektif:escalateToId value="alice"/>
+	<effektif:taskName value="Release version {{version}}"/>
+	<effektif:form>
+	  <effektif:description>Test results &amp; comments</e:description>
+	  <effektif:field id="f1" name="Test summary" expression="v1"/>
+	</e:form>
   </extensionElements>
 </userTask>
 ```

@@ -7,7 +7,8 @@ An exclusive gateway is used to fork and join sequence flows for conditionally e
 [`com.effektif.workflow.api.activities.ExclusiveGateway`](http://effektif.github.io/javadoc/com/effektif/workflow/api/activities/ExclusiveGateway.html)
 
 ```java
-ExclusiveGateway activity = (ExclusiveGateway) new ExclusiveGateway("fork")
+ExclusiveGateway activity = (ExclusiveGateway) new ExclusiveGateway()
+  .id("test-ok")
   .defaultTransitionId("proceed");
 ```
 
@@ -16,7 +17,7 @@ ExclusiveGateway activity = (ExclusiveGateway) new ExclusiveGateway("fork")
 ```json
 {
   "type" : "exclusiveGateway",
-  "id" : "fork",
+  "id" : "test-ok",
   "defaultTransitionId" : "proceed"
 }
 ```
@@ -24,5 +25,5 @@ ExclusiveGateway activity = (ExclusiveGateway) new ExclusiveGateway("fork")
 ### BPMN XML
 
 ```xml
-<exclusiveGateway id="fork"/>
+<exclusiveGateway id="test-ok" effektif:defaultTransitionId="proceed"/>
 ```
