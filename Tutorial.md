@@ -217,11 +217,11 @@ In this code, the workflow engine allows you to use a `WorkflowQuery` to find th
 via the tasks that the engine creates for the activities in the workflow model.
 
 
-## Using the `TaskService` to access tasks
+## Querying the engine to access activity instances
 
 When you start the workflow, 
-the workflow engine creates a task for the _Move open issues_ task that is the first activity in the sequence. To see these tasks, add a `tasks` command that lists open tasks, 
-and a `task` command that shows the details of a single task.
+the workflow engine creates a task for the _Move open issues_ task that is the first activity in the sequence. To see these tasks, add a `tasks` command that lists open activity instances, 
+and a `task` command that shows the details of a single activity instance.
 
 As before, add the new commands to the `switch` statement:
 
@@ -234,68 +234,87 @@ case "tasks":
   break;
 ```
 
-The `listOpenTasks` method will use a query to fetch a list of tasks that are open. 
-Before you can do this, 
-declare the `TaskService` with the `configuration` and `engine` static fields at the top of the class:
-
-```java
-private static TaskService taskService = configuration.getTaskService();
-```
-
-Now, add the `listOpenTasks` method, 
-which uses the `TaskService` to execute the query:
+Add the `listOpenTasks` method, which uses a query to fetch a list of tasks that are open. 
 
 ```java
 private static void listOpenTasks() {
-  for (Task task : taskService.findTasks(new TaskQuery().open())) {
-    System.out.println(String.format("  %s: %s (%s)",
-      task.getId(), task.getName(), task.getSourceWorkflowId()));
+  for (WorkflowInstance workflowInstance : engine.findWorkflowInstances(new WorkflowInstanceQuery())) {
+    for (ActivityInstance task : workflowInstance.getActivityInstances()) {
+      if (task.isOpen()) {
+        System.out.println(String.format("  %s-%s: %s", workflowInstance.getId(), task.getId(), task.getActivityId()));
+      }
+    }
   }
 }
 ```
 
-Similarly, add the `showTask` method will use a `JsonService` to output task properties in JSON format. 
+The output combines a workflow instance ID, such as `a7455696-53e8-42ef-86c6-7e11da9fa861`, 
+with an activity instance ID, such as `1`.
+
+Similarly, add the `showTask` method, which will use a `JsonStreamMapper` to output task properties in JSON format. 
 Add the service declaration at the top of the file:
 
 ```java
-private static JsonService jsonService = configuration.get(JsonService.class);
+private static JsonStreamMapper jsonService = jsonMapper = configuration.get(JsonStreamMapper.class);
 ```
 
-Then add the `showTask` method itself:
+Then add the `showTask` method itself, which uses helper methods to parse the task ID, and to look up the workflow instance and activity instance:
 
 ```java
 private static void showTask(String commandLine) {
-  String taskId = commandLine.substring("task".length()).trim();
-  Task task = taskService.findTaskById(new TaskId(taskId));
-  System.out.println(jsonService.objectToJsonStringPretty(task));
+  final Matcher taskIdMatcher = parseTaskId(commandLine);
+  final WorkflowInstance workflowInstance = findWorkflowInstance(taskIdMatcher.group(1));
+  final ActivityInstance activityInstance = findActivityInstance(workflowInstance, taskIdMatcher.group(2));
+  System.out.println(jsonMapper.write(activityInstance));
+}
+
+private static Matcher parseTaskId(String commandLine) {
+  final String taskId = commandLine.substring(commandLine.indexOf(' ')).trim();
+  final Pattern pattern = Pattern.compile("([0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12})-([0-9])");
+  return pattern.matcher(taskId);
+}
+
+private static WorkflowInstance findWorkflowInstance(String workflowInstanceId) {
+  final WorkflowInstanceQuery query = new WorkflowInstanceQuery().workflowInstanceId(new WorkflowInstanceId(workflowInstanceId));
+  List<WorkflowInstance> workflows = engine.findWorkflowInstances(query);
+  return workflows.get(0);
+}
+
+private static ActivityInstance findActivityInstance(WorkflowInstance workflowInstance, String activityInstanceId) {
+  for (ActivityInstance task : workflowInstance.getActivityInstances()) {
+    if (task.getId().equals(activityInstanceId)) {
+      return task;
+    }
+  }
 }
 ```
 
 Run the application to see the output:
 
-	Deployed workflow 3202c3fd-c13e-49df-b5b3-12fe1efee0ab
-	> start release
-	Started workflow Software release
-	> tasks
-	  1: Move open issues (release)
-	> task 1
-	{
-	  "id" : "1",
-	  "name" : "Move open issues",
-	  "lastUpdated" : "2015-03-10T16:30:55.666",
-	  "activityId" : "Move open issues",
-	  "activityInstanceId" : "1",
-	  "workflowInstanceId" : "0907cd45-92aa-405c-8925-1e6745e59666",
-	  "sourceWorkflowId" : "release",
-	  "workflowId" : "3202c3fd-c13e-49df-b5b3-12fe1efee0ab"
-	}
+    10:59:27.217 [main] DEBUG c.e.workflow.api.WorkflowEngine - Deploying workflow
+    Deployed workflow fef67571-761a-481a-8335-b68c545a7e84
+    > start release
+    10:59:29.641 [main] DEBUG c.e.workflow.api.WorkflowEngine - Created (release|a7455696-53e8-42ef-86c6-7e11da9fa861)
+    10:59:29.641 [main] DEBUG c.e.workflow.api.WorkflowEngine - Starting (release|a7455696-53e8-42ef-86c6-7e11da9fa861)
+    10:59:29.642 [main] DEBUG c.e.workflow.api.WorkflowEngine - Starting (Move open issues|1|ReceiveTask)
+    Started workflow release
+    > tasks
+      a7455696-53e8-42ef-86c6-7e11da9fa861-1: Move open issues
+    > task a7455696-53e8-42ef-86c6-7e11da9fa861-1
+    {
+      "id" : "1",
+      "activityId" : "Move open issues",
+      "start" : "2015-05-26T08:59:29.641"
+    }
 
 The `tasks` command lists a single task, 
-with ID `1` and workflow ID `release`. 
-The `task` command uses this task ID to select the task.
+with ID `a7455696-53e8-42ef-86c6-7e11da9fa861-1` and workflow ID `release`. 
+The `task` command uses this task ID to select the task,
+with workflow instance ID `a7455696-53e8-42ef-86c6-7e11da9fa861`
+and activity instance ID `1`.
 
-The _Move open issues_ task is the first of three activities in the workflow you defined. 
-To see the next tasks, you need to be able mark the first task as _complete_. 
+The _Move open issues_ task is the first of two activities in the workflow you defined. 
+To see the next task, you need to be able mark the first task as _complete_. 
 To complete this section of the tutorial, then, 
 add one last command to your application.
 
@@ -316,9 +335,15 @@ Then add the `completeTask` method:
 
 ```java
 private static void completeTask(String commandLine) {
-  String taskId = commandLine.substring("complete".length()).trim();
-  Task task = taskService.completeTask(taskId);
-  System.out.println("Completed task " + task.getId());
+  final Matcher taskIdMatcher = parseTaskId(commandLine);
+  String workflowInstanceId = taskIdMatcher.group(1);
+  String activityInstanceId = taskIdMatcher.group(2);
+
+  final Message message = new Message()
+    .workflowInstanceId(new WorkflowInstanceId(workflowInstanceId))
+    .activityInstanceId(activityInstanceId);
+  engine.send(message);
+  System.out.println(String.format("Completed task %s-%s", workflowInstanceId, activityInstanceId));
 }
 ```
 
@@ -328,5 +353,5 @@ private static void completeTask(String commandLine) {
 is the complete code for the complete class, 
 in addition to the `pom.xml` and `SoftwareRelease.java` files shown above.
 
-Now you have a simple workflow application in less than 100 lines of code, 
+Now you have a simple workflow application in less than 150 lines of code, 
 plus the workflow definition and Maven configuration.
