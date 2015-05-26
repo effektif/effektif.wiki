@@ -46,16 +46,11 @@ These short videos by Thomas Allweyer show the essence of parallel and exclusive
 
 ```java
 Workflow workflow = new Workflow()
-  .sourceWorkflowId("Release")
-  .activity("Move open issues", new UserTask()
-    .assigneeId("johndoe")
-    .transitionToNext())
-  .activity("Check continuous integration", new UserTask()
-    .transitionToNext())
-  .activity("Notify community", new EmailTask()
-    .to("releases@example.com")
-    .subject("New version released")
-    .bodyText("Enjoy!"));
+    .sourceWorkflowId("release")
+    .name("Software release")
+    .activity("Move open issues", new NoneTask()
+      .transitionToNext())
+    .activity("Check continuous integration", new ReceiveTask());
 ```
 
 Next, 

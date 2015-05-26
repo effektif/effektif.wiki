@@ -69,14 +69,11 @@ Here's how you can create this workflow in Java:
 // Create a workflow
 Workflow workflow = new Workflow()
   .sourceWorkflowId("Release")
-  .activity("Move open issues", new UserTask()
+  .activity("Move open issues", new ReceiveTask()
     .transitionToNext())
-  .activity("Check continuous integration", new UserTask()
+  .activity("Check continuous integration", new NoneTask()
     .transitionToNext())
-  .activity("Notify community", new EmailTask()
-    .to("releases@example.com")
-    .subject("New version released")
-    .bodyText("Enjoy!"));
+  .activity("Notify community", new HttpServiceTask());
 ```
 
 The workflow model can be easily converted to/from JSON:
@@ -84,19 +81,14 @@ The workflow model can be easily converted to/from JSON:
 {
   "id" : "25077976-bd66-432e-a269-68de86ad78b7",
   "activities" : [ {
-    "type" : "userTask",
+    "type" : "receiveTask",
     "id" : "Move open issues"
   }, {
-    "type" : "userTask",
+    "type" : "receiveTask",
     "id" : "Check continuous integration"
   }, {
-    "type" : "email",
-    "id" : "Notify community",
-    "toEmailAddresses" : [ {
-      "value" : "releases@example.com"
-    } ],
-    "subject" : "New version released",
-    "bodyText" : "Enjoy!"
+    "type" : "http",
+    "id" : "Notify community"
   } ],
   "transitions" : [ {
     "from" : "Move open issues",
@@ -114,15 +106,9 @@ or BPMN:
 ```xml
 <definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL" xmlns:effektif="effektif.com:1">
   <process id="Release">
-    <userTask id="Move open issues"/>
-    <userTask id="Check continuous integration"/>
-    <serviceTask id="Notify community" effektif:type="email">
-      <extensionElements>
-        <effektif:subject value="New version released"/>
-        <effektif:bodyText>Enjoy!</effektif:bodyText>
-        <effektif:to value="releases@example.com"/>
-      </extensionElements>
-    </serviceTask>
+    <receiveTask id="Move open issues"/>
+    <receiveTask id="Check continuous integration"/>
+    <serviceTask id="Notify community" effektif:type="http"/>
     <sequenceFlow sourceRef="Move open issues" targetRef="Check continuous integration"/>
     <sequenceFlow sourceRef="Check continuous integration" targetRef="Notify community"/>
   </process>

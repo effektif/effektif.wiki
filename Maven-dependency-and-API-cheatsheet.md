@@ -57,15 +57,11 @@ you have to deploy the workflow in the engine.
 
 ```java
 Workflow workflow = new Workflow()
-  .sourceWorkflowId("Release")
-  .activity("Move open issues", new UserTask()
-    .transitionToNext())
-  .activity("Check continuous integration", new UserTask()
-    .transitionToNext())
-  .activity("Notify community", new EmailTask()
-    .to("releases@example.com")
-    .subject("New version released")
-    .bodyText("Enjoy!"));
+    .sourceWorkflowId("release")
+    .name("Software release")
+    .activity("Move open issues", new NoneTask()
+      .transitionToNext())
+    .activity("Check continuous integration", new ReceiveTask());
 
 String workflowId = workflowEngine
   .deployWorkflow(workflow)

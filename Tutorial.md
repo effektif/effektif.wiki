@@ -57,21 +57,17 @@ Add a Java class to define the workflow:
 
 ```java
 // src/main/java/SoftwareRelease.java
-import com.effektif.workflow.api.activities.EmailTask;
-import com.effektif.workflow.api.activities.UserTask;
+import com.effektif.workflow.api.activities.NoneTask;
+import com.effektif.workflow.api.activities.ReceiveTask;
 import com.effektif.workflow.api.workflow.Workflow;
 
 public class SoftwareRelease {
   public static Workflow workflow = new Workflow()
     .sourceWorkflowId("release")
-    .activity("Move open issues", new UserTask()
+    .name("Software release")
+    .activity("Move open issues", new NoneTask()
       .transitionToNext())
-    .activity("Check continuous integration", new UserTask()
-      .transitionToNext())
-    .activity("Notify community", new EmailTask()
-      .to("releases@example.com")
-      .subject("New version released")
-      .bodyText("Enjoy!"));
+    .activity("Check continuous integration", new ReceiveTask());
 }
 ```
 
@@ -224,7 +220,7 @@ via the tasks that the engine creates for the activities in the workflow model.
 ## Using the `TaskService` to access tasks
 
 When you start the workflow, 
-the workflow engine creates a task for the _Move open issues_ user task that is the first activity in the sequence. To see these tasks, add a `tasks` command that lists open tasks, 
+the workflow engine creates a task for the _Move open issues_ task that is the first activity in the sequence. To see these tasks, add a `tasks` command that lists open tasks, 
 and a `task` command that shows the details of a single task.
 
 As before, add the new commands to the `switch` statement:

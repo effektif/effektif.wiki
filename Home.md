@@ -23,9 +23,7 @@ The user guide is for developers who use the Effektif workflow engine to build w
 * [[Data types]]
 * [[Expressions]]
 * [[Adapters]]
-* [[Forms]]
 * [[REST API]]
-* [[Tasks and cases]]
 * [[Multi-instance tasks]]
 * [[Advanced features]]
 
