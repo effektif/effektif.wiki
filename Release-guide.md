@@ -20,7 +20,7 @@ mvn versions:set -DnewVersion=3.0.0-alphaX -DgenerateBackupPoms=false
 Mind the `v` prefix
 
 ```
-git branch -d v3.0.0-alphaX
+git tag v3.0.0-alphaX
 git push origin v3.0.0-alphaX
 ```
 
