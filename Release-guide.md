@@ -35,11 +35,17 @@ http://central.sonatype.org/pages/working-with-pgp-signatures.html
 http://central.sonatype.org/pages/apache-maven.html
 
 
-#### Publish the release on github
+#### Publish the release on GitHub
 
-https://github.com/effektif/effektif/releases
+https://github.com/effektif/effektif/releases/new
+
+* _Tag version_ and _Release title_ are both the release tag, e.g. `v3.0.0-alphaX`
+* Add release notes
+* Check the _This is a pre-release_ option
 
 #### Tweet
+
+Effektif open-source release v3.0.0-alpha2: simplified workflow engine API https://github.com/effektif/effektif/releases/tag/v3.0.0-alpha2
 
 #### Delete a release branch
 
