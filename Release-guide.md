@@ -43,11 +43,11 @@ https://github.com/effektif/effektif/releases/new
 * Add release notes
 * Check the _This is a pre-release_ option
 
-#### Tweet
+#### Announce the release on Twitter and in the Gitter chat room
 
 Effektif open-source release v3.0.0-alpha2: simplified workflow engine API https://github.com/effektif/effektif/releases/tag/v3.0.0-alpha2
 
-#### Delete a release branch
+#### Delete the release branch
 
 ```
 git branch -d 3.0.0-alphaX
