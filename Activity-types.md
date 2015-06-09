@@ -15,6 +15,8 @@ Gateways:
 * [[Exclusive Gateway]]
 * [[Parallel Gateway]]
 
+You can also add your own [[custom activity types]].
+
 ### Attributes
 
 Each activity type has a number of attributes, with different types, that are mapped to both Java and JSON types. In the Java API, each attribute is either a simple value, or a [`Binding`](http://effektif.github.io/javadoc/com/effektif/workflow/api/workflow/Binding.html), which can either be a value or an [[expression|Expressions]].
