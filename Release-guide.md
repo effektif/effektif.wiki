@@ -28,7 +28,7 @@ git push origin v3.0.0-alphaX
 
 This requires public GPG keys.  For now, only Tom has them set up.
 ```
-mvn -Prelease clean depoy
+mvn -Prelease clean deploy
 ```
 
 http://central.sonatype.org/pages/working-with-pgp-signatures.html
