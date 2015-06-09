@@ -11,12 +11,12 @@ You can add multi-instance tasks to your workflow using the Java API, as shown i
 
 ```java
 Workflow workflow = new Workflow()
-  .variable("servers", new ListType(new TextType())) // 1
+  .variable("servers", new ListType(TextType.INSTANCE)) // 1
   .activity("deploy-release", new Call() // 2
     .taskName("Deploy on {{serverName}}") // 3
     .multiInstance(new MultiInstance() // 4
       .valuesExpression("servers") // 5
-      .variable("serverName", new TextType()))); // 6
+      .variable("serverName", TextType.INSTANCE))); // 6
 ```
 
 This example constructs a workflow as follows.
