@@ -19,8 +19,8 @@ activity.setDescription("Ends the process when the release is complete.");
 
 ```json
 {
-  "type" : "endEvent",
   "id" : "releaseComplete",
+  "type" : "endEvent",
   "name" : "software released",
   "description" : "Ends the process when the release is complete."
 }

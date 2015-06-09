@@ -5,7 +5,7 @@ A Java service task is a [[service task]] that invokes a Java method.
 [`com.effektif.workflow.api.activities.JavaServiceTask`](http://effektif.github.io/javadoc/com/effektif/workflow/api/activities/JavaServiceTask.html)
 
 ```java
-JavaServiceTask activity = new JavaServiceTask("profilePerformance");
+JavaServiceTask activity = new JavaServiceTask().id("profilePerformance");
 ```
 
 ### JSON

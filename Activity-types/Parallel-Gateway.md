@@ -18,7 +18,7 @@ ends somewhere else in the scope.
 [`com.effektif.workflow.api.activities.ParallelGateway`](http://effektif.github.io/javadoc/com/effektif/workflow/api/activities/ParallelGateway.html)
 
 ```java
-ParallelGateway activity = new ParallelGateway("fork");
+ParallelGateway activity = new ParallelGateway().id("fork");
 ```
 
 ### JSON

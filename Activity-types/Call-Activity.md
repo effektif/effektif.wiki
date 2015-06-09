@@ -21,10 +21,10 @@ activity.setSubWorkflowSource("releaseTests");
 
 ```json
 {
+  "id" : "runTests",
   "type" : "call",
   "subWorkflowId" : "software-release",
-  "subWorkflowSource" : "releaseTests",
-  "id" : "runTests"
+  "subWorkflowSource" : "releaseTests"
 }
 ```
 

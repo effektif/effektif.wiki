@@ -16,8 +16,8 @@ ExclusiveGateway activity = (ExclusiveGateway) new ExclusiveGateway()
 
 ```json
 {
-  "type" : "exclusiveGateway",
   "id" : "test-ok",
+  "type" : "exclusiveGateway",
   "defaultTransitionId" : "proceed"
 }
 ```
