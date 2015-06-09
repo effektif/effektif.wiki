@@ -5,7 +5,7 @@ Branch names can optionally be used in the process of releasing and they should 
 #### Create a release branch
 
 ```
-git branch -d 3.0.0-alphaX
+git branch 3.0.0-alphaX
 git push origin 3.0.0-alphaX
 ```
 
