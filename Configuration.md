@@ -94,19 +94,3 @@ Configuration configuration = new MemoryConfiguration();
 The in-memory configuration uses maps as storage.
 No serialisation or deserialisation is performed. 
 
-
-# Outgoing email server
-
-For example, to send outgoing mail via the GMail SMTP server:
-
-```java
-Configuration configuration = new MemoryConfiguration();
-configuration.get(EmailServiceImpl.class)
-  // by default, localhost and port 25 are configured
-  .host("smtp.gmail.com") // overwrite the default server
-  .ssl() // also sets the port to the default ssl port 465 
-  .tls() // also sets the port to the default tls port 587
-  .connectionTimeoutSeconds(34523523l)
-  .authenticate("youraccount@gmail.com", "***");
-```
-
