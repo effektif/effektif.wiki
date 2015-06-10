@@ -67,7 +67,7 @@ Here's how you can create this workflow in Java:
 
 ```java
 // Create a workflow
-Workflow workflow = new Workflow()
+ExecutableWorkflow workflow = new ExecutableWorkflow()
   .sourceWorkflowId("Release")
   .activity("Move open issues", new ReceiveTask()
     .transitionToNext())

@@ -1,7 +1,7 @@
 The simplest way to deploy a workflow is like this
 
 ```java
-Workflow workflow = ...;
+ExecutableWorkflow workflow = ...;
   
 workflowEngine.deploy(workflow);
 ```
@@ -12,7 +12,7 @@ the BPMN parser or it can be parsed from JSON.
 If you want to version your workflows, use `sourceWorkflowId` like this:
  
 ```java
-Workflow workflow = new Workflow()
+ExecutableWorkflow workflow = new ExecutableWorkflow()
   .sourceWorkflowId("Release")
   ...;
   
@@ -29,7 +29,7 @@ id of the workflow.
 Deploying a new version:
 
 ```java
-Workflow workflow = new Workflow()
+ExecutableWorkflow workflow = new ExecutableWorkflow()
   .sourceWorkflowId("Release")
   ...;
   

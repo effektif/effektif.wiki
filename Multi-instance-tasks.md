@@ -10,7 +10,7 @@ In Effektif, several [[activity types]] support this case with _multi-instance_ 
 You can add multi-instance tasks to your workflow using the Java API, as shown in the following example.
 
 ```java
-Workflow workflow = new Workflow()
+ExecutableWorkflow workflow = new ExecutableWorkflow()
   .variable("servers", new ListType(TextType.INSTANCE)) // 1
   .activity("deploy-release", new Call() // 2
     .taskName("Deploy on {{serverName}}") // 3

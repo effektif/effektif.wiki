@@ -56,7 +56,7 @@ Before workflow instances can be started,
 you have to deploy the workflow in the engine.
 
 ```java
-Workflow workflow = new Workflow()
+ExecutableWorkflow workflow = new ExecutableWorkflow()
     .sourceWorkflowId("release")
     .name("Software release")
     .activity("Move open issues", new NoneTask()

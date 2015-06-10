@@ -45,7 +45,7 @@ These short videos by Thomas Allweyer show the essence of parallel and exclusive
 ## Building workflows in Java
 
 ```java
-Workflow workflow = new Workflow()
+ExecutableWorkflow workflow = new ExecutableWorkflow()
     .sourceWorkflowId("release")
     .name("Software release")
     .activity("Move open issues", new NoneTask()
