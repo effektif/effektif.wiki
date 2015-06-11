@@ -52,3 +52,7 @@ Effektif open-source release v3.0.0-alpha2: simplified workflow engine API https
 
     mvn versions:set -DnewVersion=3.0.0-alphaY-SNAPSHOT -DgenerateBackupPoms=false
     git commit -am 'Set snapshot version'
+
+#### Update documentation
+
+Update the Maven dependency on the [[Maven dependency and API cheatsheet]] page.
