@@ -6,7 +6,7 @@ Declare this dependency in your pom.xml to get started:
 <dependency> 
   <groupId>com.effektif</groupId>
   <artifactId>effektif-mongo</artifactId>
-  <version>3.0.0-alpha1</version>
+  <version>3.0.0-alpha2</version>
 </dependency>
 ```
 
