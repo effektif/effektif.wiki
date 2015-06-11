@@ -1,5 +1,3 @@
-### Listeners
-
 Java API: [`com.effektif.workflow.impl.WorkflowExecutionListener`](http://effektif.github.io/javadoc/com/effektif/workflow/impl/WorkflowExecutionListener.html)
 
 **Warning: unstable, advanced feature.** Listeners are an advanced feature and not 
