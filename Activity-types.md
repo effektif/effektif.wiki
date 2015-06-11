@@ -15,7 +15,7 @@ Gateways:
 * [[Exclusive Gateway]]
 * [[Parallel Gateway]]
 
-You can also add your own [[custom activity types]].
+You can also add your own [[custom activity types]] to integrate with other systems.
 
 ### Attributes
 
