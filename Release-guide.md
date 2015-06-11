@@ -55,4 +55,4 @@ Effektif open-source release v3.0.0-alpha2: simplified workflow engine API https
 
 #### Update documentation
 
-Update the Maven dependency on the [[Maven dependency and API cheatsheet]] page.
+Update the Maven dependency on the [[Maven dependency and API cheatsheet]] page and in the [[Tutorial]].
