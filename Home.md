@@ -27,6 +27,7 @@ The user guide is for developers who use the Effektif workflow engine to build w
 * [[REST API]]
 * [[Multi-instance tasks]]
 * [[Advanced features]]
+* [[Custom activity types]]
 
 See also:
 
