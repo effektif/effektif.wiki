@@ -37,7 +37,7 @@ to specify the Effektif dependency.
     <dependency> 
       <groupId>com.effektif</groupId>
       <artifactId>effektif-workflow-impl</artifactId>
-      <version>3.0.0-alpha2</version>
+      <version>3.0.0-beta1</version>
     </dependency>
   </dependencies>
 </project>
