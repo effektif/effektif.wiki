@@ -6,21 +6,20 @@ First check that you have no uncommitted changes.
 
 #### Create a release branch
 
-    git branch 3.0.0-alphaX
-    git checkout 3.0.0-alphaX
-    If you want to share the release branch: git push origin 3.0.0-alphaX
+    git checkout -b 3.0.0-betaX
+    If you want to share the release branch: git push origin 3.0.0-betaX
 
 #### Remove -SNAPSHOT from the version on the branch 
 
-    mvn versions:set -DgenerateBackupPoms=false -DnewVersion=3.0.0-alphaX
+    mvn versions:set -DgenerateBackupPoms=false -DnewVersion=3.0.0-betaX
     git commit -am 'Set release version'
 
 #### Create a release tag
 
 Mind the `v` prefix
 
-    git tag v3.0.0-alphaX
-    git push origin v3.0.0-alphaX
+    git tag v3.0.0-betaX
+    git push origin v3.0.0-betaX
 
 #### Publish the release on the central repository
 
@@ -36,18 +35,18 @@ http://central.sonatype.org/pages/apache-maven.html
 
 https://github.com/effektif/effektif/releases/new
 
-* _Tag version_ and _Release title_ are both the release tag, e.g. `v3.0.0-alphaX`
+* _Tag version_ and _Release title_ are both the release tag, e.g. `v3.0.0-betaX`
 * Add release notes
 * Check the _This is a pre-release_ option
 
 #### Announce the release on Twitter and in the Gitter chat room
 
-Effektif open-source release v3.0.0-alpha2: simplified workflow engine API https://github.com/effektif/effektif/releases/tag/v3.0.0-alpha2
+Effektif open-source release v3.0.0-alpha2: simplified workflow engine API https://github.com/effektif/effektif/releases/tag/v3.0.0-betaX
 
 #### Delete the release branch
 
-    git branch -d 3.0.0-alphaX
-    git push origin :3.0.0-alphaX
+    git branch -d 3.0.0-betaX
+    git push origin :3.0.0-betaX
 
 #### Increase version on master 
 
