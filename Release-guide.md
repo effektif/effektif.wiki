@@ -8,6 +8,7 @@ First check that you have no uncommitted changes.
 
     git branch 3.0.0-alphaX
     git push origin 3.0.0-alphaX
+    Note sure, but think you also need to `git checkout 3.0.0-alphaX`
 
 #### Remove -SNAPSHOT from the version on the branch 
 
