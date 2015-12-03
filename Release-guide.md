@@ -50,7 +50,8 @@ Effektif open-source release v3.0.0-alpha2: simplified workflow engine API https
 
 #### Increase version on master 
 
-    mvn versions:set -DnewVersion=3.0.0-alphaY-SNAPSHOT -DgenerateBackupPoms=false
+    git checkout master
+    mvn versions:set -DgenerateBackupPoms=false -DnewVersion=3.0.0-betaX-SNAPSHOT
     git commit -am 'Set snapshot version'
 
 #### Update documentation
