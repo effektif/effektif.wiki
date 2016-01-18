@@ -12,7 +12,7 @@ First check that you have no uncommitted changes.
 #### Remove -SNAPSHOT from the version on the branch 
 
     mvn versions:set -DgenerateBackupPoms=false -DnewVersion=3.0.0-betaX
-    git commit -am 'Set release version'
+    git commit -am 'Set version to 3.0.0-betaX'
 
 #### Create a release tag
 
