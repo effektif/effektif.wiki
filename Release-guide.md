@@ -1,3 +1,5 @@
+This page explains how to publish a release to https://oss.sonatype.org/#nexus-search;quick~effektif
+
 Every release should have a git tag that starts with a prefix 'v'
 
 Branch names can optionally be used in the process of releasing and they should have the plain version name.  Release branches should be cleaned up afterwards.
