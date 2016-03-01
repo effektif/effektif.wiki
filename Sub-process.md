@@ -1,4 +1,4 @@
-A call activity invokes another workflow and ends when the other workflow instance completes.
+A sub-process invokes another workflow and ends when the other workflow instance completes.
 
 Attribute | Type | Description
 ---------|------|-------------
@@ -7,10 +7,10 @@ sub-workflow source | BPMN ID value | The sub-workflow’s external ID.
 
 ### Java API
 
-[`com.effektif.workflow.api.activities.Call`](http://effektif.github.io/javadoc/com/effektif/workflow/api/activities/Call.html)
+[`com.effektif.workflow.api.activities.SubProcess`](http://effektif.github.io/javadoc/com/effektif/workflow/api/activities/SubProcess.html)
 
 ```java
-Call activity = new Call()
+SubProcess activity = new SubProcess()
   .id("runTests")
   .subWorkflowName("Run tests")
   .subWorkflowId(new WorkflowId(workflowId()));
@@ -22,7 +22,7 @@ activity.setSubWorkflowSource("releaseTests");
 ```json
 {
   "id" : "runTests",
-  "type" : "call",
+  "type" : "subProcess",
   "subWorkflowId" : "software-release",
   "subWorkflowSource" : "releaseTests"
 }
@@ -31,5 +31,5 @@ activity.setSubWorkflowSource("releaseTests");
 ### BPMN XML
 
 ```xml
-<callActivity id="runTests" effektif:subWorkflowId="software-release" effektif:subWorkflowSource="releaseTests"/>
+<subProcess id="runTests" effektif:subWorkflowId="software-release" effektif:subWorkflowSource="releaseTests"/>
 ```
