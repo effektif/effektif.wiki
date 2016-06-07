@@ -39,4 +39,3 @@ See also:
 ## Project overview
 
 * [[Team]]
-* [[Road map]]
