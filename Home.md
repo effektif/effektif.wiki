@@ -39,3 +39,7 @@ See also:
 ## Project overview
 
 * [[Team]]
+
+## Road map
+
+The Effektif workflow engine does not currently have its own road map, but is still under development. The Effektif workflow engine forms the core of the [Signavio Workflow](http://www.signavio.com/products/workflow/) product. This means that ongoing development consists of bug fixes and any engine enhancements that Signavio Workflow requires.
